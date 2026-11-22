@@ -24,3 +24,4 @@ scripts = Array[Dictionary]([{
 "trigger": "on_play",
 "value": 22
 }])
+animation_key = "fireball"

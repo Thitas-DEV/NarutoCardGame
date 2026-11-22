@@ -500,7 +500,7 @@ func _execute_melee_dash(ability: AbilityData, target_character: Node2D, on_hit:
 				SoundManager.play_sfx("hit", 1.3)
 				_trigger_screen_shake(ability.screen_shake_intensity if ability.screen_shake_intensity > 0 else 8.0)
 			)
-			tw.tween_interval(0.25)
+			tw.tween_interval(0.45)
 			tw.tween_property(self, "global_position", base_pos, 0.2).set_trans(Tween.TRANS_QUAD)
 			tw.tween_callback(func():
 				aura_active = false
@@ -581,8 +581,16 @@ func _execute_projectile(ability: AbilityData, target_character: Node2D, on_hit:
 		else:
 			target_character.play_damage_animation()
 		
+	var anim_duration = 0.55
+	if animated_sprite and animated_sprite.sprite_frames:
+		var cur_anim = animated_sprite.animation
+		if animated_sprite.sprite_frames.has_animation(cur_anim):
+			var fc = animated_sprite.sprite_frames.get_frame_count(cur_anim)
+			var spd = animated_sprite.sprite_frames.get_animation_speed(cur_anim)
+			if fc > 0 and spd > 0.0:
+				anim_duration = clampf(float(fc) / spd, 0.45, 1.2)
 	var tw = create_tween()
-	tw.tween_interval(0.45)
+	tw.tween_interval(anim_duration)
 	tw.tween_callback(func():
 		is_animating = false
 		play_custom_animation("idle")

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="CharacterData" load_steps=8 format=3]
+[gd_resource type="Resource" script_class="CharacterData" load_steps=10 format=3]
 
 [ext_resource type="Script" path="res://src/core/character_data.gd" id="1_chdt"]
 [ext_resource type="Resource" path="res://data/abilities/chidori.tres" id="2_chidori"]
@@ -7,12 +7,15 @@
 [ext_resource type="Resource" path="res://data/abilities/kawarimi_trap.tres" id="5_kawarimi_trap"]
 [ext_resource type="Resource" path="res://data/abilities/kirin.tres" id="6_kirin"]
 [ext_resource type="Resource" path="res://data/abilities/sasuke_slash.tres" id="7_sasuke_slash"]
+[ext_resource type="SpriteFrames" uid="uid://nic7wnu7bab2" path="res://data/characters/sasuke_frames.tres" id="8_sasuke_frames"]
+[ext_resource type="Texture2D" path="res://assets/characters/sasuke/Sasuke/idle/idle_1.png" id="9_sasuke_portrait"]
 
 [resource]
 script = ExtResource("1_chdt")
 id = "sasuke"
 name = "Sasuke Uchiha"
 title = "Prodígio Uchiha (Fogo & Raio)"
+portrait = ExtResource("9_sasuke_portrait")
 tags = Array[String]([])
 max_hp = 80
 current_hp = 80
@@ -20,4 +23,5 @@ attack_modifier = 1.0
 avatar_color = Color(0.2, 0.4, 0.9, 1)
 secondary_color = Color(0.9, 0.9, 0.95, 1)
 chakra_affinities = Array[int]([2, 5])
+sprite_frames = ExtResource("8_sasuke_frames")
 starting_deck = Array[Resource("res://src/core/ability_data.gd")]([ExtResource("7_sasuke_slash"), ExtResource("7_sasuke_slash"), ExtResource("7_sasuke_slash"), ExtResource("3_iron_guard"), ExtResource("3_iron_guard"), ExtResource("5_kawarimi_trap"), ExtResource("4_katon_gokakyu"), ExtResource("4_katon_gokakyu"), ExtResource("2_chidori"), ExtResource("6_kirin")])

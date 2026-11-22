@@ -1,110 +1,370 @@
 [gd_resource type="SpriteFrames" format=3 uid="uid://nic7wnu7bab2"]
 
-[ext_resource type="Texture2D" uid="uid://dofkj66phn1hh" path="res://assets/characters/naruto/naruto/narut shipudeo/naruto senin/golpear/arriba/arriba 2.bmp" id="1_qtc1r"]
-[ext_resource type="Texture2D" uid="uid://bo8f4t24i1sgq" path="res://assets/characters/naruto/naruto/narut shipudeo/naruto senin/golpear/arriba/arriba 3.bmp" id="2_dp25b"]
-[ext_resource type="Texture2D" uid="uid://drmnkpc7wwobe" path="res://assets/characters/naruto/naruto/narut shipudeo/naruto senin/golpear/arriba/arriba 4.bmp" id="3_3q2w2"]
-[ext_resource type="Texture2D" uid="uid://pj6ddb4mg4hs" path="res://assets/characters/naruto/naruto/narut shipudeo/naruto senin/golpear/arriba/arriba.bmp" id="4_7buvq"]
-[ext_resource type="Texture2D" uid="uid://ct4ups4x53i6d" path="res://assets/effects/jutsus/substituicao/substitution_jutsu_sheet.png" id="5_dp25b"]
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_13hvk"]
-atlas = ExtResource("5_dp25b")
-region = Rect2(0, 0, 64, 96)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_p4o5u"]
-atlas = ExtResource("5_dp25b")
-region = Rect2(0, 96, 64, 96)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_fyun2"]
-atlas = ExtResource("5_dp25b")
-region = Rect2(0, 192, 64, 96)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_pf2dp"]
-atlas = ExtResource("5_dp25b")
-region = Rect2(0, 288, 64, 96)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_f2smm"]
-atlas = ExtResource("5_dp25b")
-region = Rect2(0, 384, 64, 96)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_xgykd"]
-atlas = ExtResource("5_dp25b")
-region = Rect2(0, 480, 64, 96)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_fe3dk"]
-atlas = ExtResource("5_dp25b")
-region = Rect2(0, 576, 64, 96)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_1n356"]
-atlas = ExtResource("5_dp25b")
-region = Rect2(0, 672, 64, 96)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_gomcq"]
-atlas = ExtResource("5_dp25b")
-region = Rect2(0, 768, 64, 96)
+[ext_resource type="Texture2D" uid="uid://sdb8a3ck1crw" path="res://assets/characters/sasuke/Sasuke/idle/idle_1.png" id="1_idle1"]
+[ext_resource type="Texture2D" uid="uid://bbp88yw7jplcp" path="res://assets/characters/sasuke/Sasuke/idle/idle_2.png" id="2_idle2"]
+[ext_resource type="Texture2D" uid="uid://c5rtfrw4p60h2" path="res://assets/characters/sasuke/Sasuke/idle/idle_3.png" id="3_idle3"]
+[ext_resource type="Texture2D" uid="uid://bng32ysi88f48" path="res://assets/characters/sasuke/Sasuke/Ataque/Ataque_0.png" id="4_atk0"]
+[ext_resource type="Texture2D" uid="uid://6355ex1nlanj" path="res://assets/characters/sasuke/Sasuke/Ataque/Ataque_1.png" id="5_atk1"]
+[ext_resource type="Texture2D" uid="uid://4d87qmixumag" path="res://assets/characters/sasuke/Sasuke/Ataque/Ataque_2.png" id="6_atk2"]
+[ext_resource type="Texture2D" uid="uid://b1f2b878k672c" path="res://assets/characters/sasuke/Sasuke/Ataque/Ataque_3.png" id="7_atk3"]
+[ext_resource type="Texture2D" uid="uid://dao7tvjhdt7dq" path="res://assets/characters/sasuke/Sasuke/Ataque/Ataque_4.png" id="8_atk4"]
+[ext_resource type="Texture2D" uid="uid://bst6ojk640qff" path="res://assets/characters/sasuke/Sasuke/Ataque/Ataque_5.png" id="9_atk5"]
+[ext_resource type="Texture2D" uid="uid://bfem0lsxbhe7f" path="res://assets/characters/sasuke/Sasuke/Ataque/Ataque_6.png" id="10_atk6"]
+[ext_resource type="Texture2D" uid="uid://dj8v5icr4fbg4" path="res://assets/characters/sasuke/Sasuke/Ataque/Ataque_7.png" id="11_atk7"]
+[ext_resource type="Texture2D" uid="uid://dd0k24c3sgvnn" path="res://assets/characters/sasuke/Sasuke/Ataque/Ataque_8.png" id="12_atk8"]
+[ext_resource type="Texture2D" uid="uid://t61gdujw2dub" path="res://assets/characters/sasuke/Sasuke/Fire Ball/FireBall_0.png" id="13_fb0"]
+[ext_resource type="Texture2D" uid="uid://c7ya4hb4nv486" path="res://assets/characters/sasuke/Sasuke/Fire Ball/FireBall_1.png" id="14_fb1"]
+[ext_resource type="Texture2D" uid="uid://n8rsanvl15yl" path="res://assets/characters/sasuke/Sasuke/Fire Ball/FireBall_2.png" id="15_fb2"]
+[ext_resource type="Texture2D" uid="uid://y1ulasr43uq0" path="res://assets/characters/sasuke/Sasuke/Fire Ball/FireBall_3.png" id="16_fb3"]
+[ext_resource type="Texture2D" uid="uid://dfbblepq5pyge" path="res://assets/characters/sasuke/Sasuke/Fire Ball/FireBall_4.png" id="17_fb4"]
+[ext_resource type="Texture2D" uid="uid://c6y5xiegg7rod" path="res://assets/characters/sasuke/Sasuke/Guard/Defense_0.png" id="18_def0"]
+[ext_resource type="Texture2D" uid="uid://0kcbf21u4fkp" path="res://assets/characters/sasuke/Sasuke/Guard/Defense_1.png" id="19_def1"]
+[ext_resource type="Texture2D" uid="uid://bym5fmq8e3ln" path="res://assets/characters/sasuke/Sasuke/Guard/Defense_2.png" id="20_def2"]
+[ext_resource type="Texture2D" uid="uid://f7iww13jepkd" path="res://assets/characters/sasuke/Sasuke/Nova pasta/Damage_10.png" id="21_dmg0"]
+[ext_resource type="Texture2D" uid="uid://dhgo5dmdj72rh" path="res://assets/characters/sasuke/Sasuke/Nova pasta/Damage_11.png" id="22_dmg1"]
+[ext_resource type="Texture2D" uid="uid://fdyp61snn2gh" path="res://assets/characters/sasuke/Sasuke/Nova pasta/Damage_12.png" id="23_dmg2"]
+[ext_resource type="Texture2D" uid="uid://bxlx880rjgb22" path="res://assets/characters/sasuke/Sasuke/Run/Run_0.png" id="24_run0"]
+[ext_resource type="Texture2D" uid="uid://7fxoitkf367" path="res://assets/characters/sasuke/Sasuke/Run/Run_1.png" id="25_run1"]
+[ext_resource type="Texture2D" uid="uid://efxaof0p2jn1" path="res://assets/characters/sasuke/Sasuke/Run/Run_2.png" id="26_run2"]
+[ext_resource type="Texture2D" uid="uid://bynme5i4hd3u6" path="res://assets/characters/sasuke/Sasuke/Run/Run_3.png" id="27_run3"]
+[ext_resource type="Texture2D" uid="uid://dnaqaamdt26um" path="res://assets/characters/sasuke/Sasuke/Run/Run_4.png" id="28_run4"]
+[ext_resource type="Texture2D" uid="uid://dfqerxqaxjcbf" path="res://assets/characters/sasuke/Sasuke/Run/Run_5.png" id="29_run5"]
+[ext_resource type="Texture2D" uid="uid://17vnru3ydtun" path="res://assets/characters/sasuke/Sasuke/Sinal de mão/Sinal_0.png" id="30_sinal0"]
+[ext_resource type="Texture2D" uid="uid://d0xrbgpxkj8i3" path="res://assets/characters/sasuke/Sasuke/Sinal de mão/Sinal_1.png" id="31_sinal1"]
+[ext_resource type="Texture2D" uid="uid://clf6f5jciv0kw" path="res://assets/characters/sasuke/Sasuke/Sinal de mão/Sinal_2.png" id="32_sinal2"]
+[ext_resource type="Texture2D" uid="uid://bxbewr73ej7a" path="res://assets/characters/sasuke/Sasuke/Kawarimi/Kawarimi_7500-0.png" id="33_kaw0"]
+[ext_resource type="Texture2D" uid="uid://cxcbg3poyogec" path="res://assets/characters/sasuke/Sasuke/Kawarimi/Kawarimi_7500-1.png" id="34_kaw1"]
+[ext_resource type="Texture2D" uid="uid://3ru8jknoreow" path="res://assets/characters/sasuke/Sasuke/Kawarimi/Kawarimi_7500-2.png" id="35_kaw2"]
+[ext_resource type="Texture2D" uid="uid://curfs3mjs80j2" path="res://assets/characters/sasuke/Sasuke/Kawarimi/Kawarimi_7500-3.png" id="36_kaw3"]
+[ext_resource type="Texture2D" uid="uid://dso1m20rq8gpy" path="res://assets/characters/sasuke/Sasuke/Kawarimi/Kawarimi_7500-4.png" id="37_kaw4"]
+[ext_resource type="Texture2D" uid="uid://b88uvq21oslqv" path="res://assets/characters/sasuke/Sasuke/Kawarimi/Kawarimi_7500-5.png" id="38_kaw5"]
+[ext_resource type="Texture2D" uid="uid://qccyqfhnme32" path="res://assets/characters/sasuke/Sasuke/Kawarimi/Kawarimi_7500-6.png" id="39_kaw6"]
+[ext_resource type="Texture2D" uid="uid://b6v0thlfbc8j5" path="res://assets/characters/sasuke/Sasuke/Kawarimi/Kawarimi_7500-7.png" id="40_kaw7"]
+[ext_resource type="Texture2D" uid="uid://bmcydy6338bng" path="res://assets/characters/sasuke/Sasuke/Kawarimi/Kawarimi_7500-8.png" id="41_kaw8"]
+[ext_resource type="Texture2D" uid="uid://bmxkl76fq536o" path="res://assets/characters/sasuke/Sasuke/Kawarimi/Kawarimi_7500-9.png" id="42_kaw9"]
 
 [resource]
 animations = [{
-"frames": [],
-"loop": 1,
-"name": &"attack",
-"speed": 5.0
-}, {
-"frames": [],
-"loop": 1,
-"name": &"chidori",
-"speed": 5.0
-}, {
-"frames": [],
-"loop": 1,
-"name": &"damage",
-"speed": 5.0
-}, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("1_qtc1r")
-}, {
+"texture": ExtResource("1_idle1")
+},
+{
 "duration": 1.0,
-"texture": ExtResource("2_dp25b")
-}, {
+"texture": ExtResource("2_idle2")
+},
+{
 "duration": 1.0,
-"texture": ExtResource("3_3q2w2")
-}, {
-"duration": 1.0,
-"texture": ExtResource("4_7buvq")
+"texture": ExtResource("3_idle3")
 }],
 "loop": 1,
 "name": &"idle",
-"speed": 5.0
-}, {
+"speed": 6.0
+},
+{
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_13hvk")
-}, {
+"texture": ExtResource("4_atk0")
+},
+{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_p4o5u")
-}, {
+"texture": ExtResource("5_atk1")
+},
+{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_fyun2")
-}, {
+"texture": ExtResource("6_atk2")
+},
+{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_pf2dp")
-}, {
+"texture": ExtResource("7_atk3")
+},
+{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_f2smm")
-}, {
+"texture": ExtResource("8_atk4")
+},
+{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_xgykd")
-}, {
+"texture": ExtResource("9_atk5")
+},
+{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_fe3dk")
-}, {
+"texture": ExtResource("10_atk6")
+},
+{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_1n356")
-}, {
+"texture": ExtResource("11_atk7")
+},
+{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_gomcq")
+"texture": ExtResource("12_atk8")
+}],
+"loop": 0,
+"name": &"attack",
+"speed": 12.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("30_sinal0")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("31_sinal1")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("4_atk0")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("5_atk1")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("6_atk2")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("8_atk4")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("9_atk5")
+}],
+"loop": 0,
+"name": &"chidori",
+"speed": 10.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("30_sinal0")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("31_sinal1")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("32_sinal2")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("13_fb0")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("14_fb1")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("15_fb2")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("16_fb3")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("17_fb4")
+}],
+"loop": 0,
+"name": &"fireball",
+"speed": 10.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("30_sinal0")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("31_sinal1")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("32_sinal2")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("13_fb0")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("14_fb1")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("15_fb2")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("16_fb3")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("17_fb4")
+}],
+"loop": 0,
+"name": &"katon",
+"speed": 10.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("18_def0")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("19_def1")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("20_def2")
+}],
+"loop": 0,
+"name": &"guard",
+"speed": 6.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("18_def0")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("19_def1")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("20_def2")
+}],
+"loop": 0,
+"name": &"defense",
+"speed": 6.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("18_def0")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("19_def1")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("20_def2")
+}],
+"loop": 0,
+"name": &"kunai_defense",
+"speed": 6.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("21_dmg0")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("22_dmg1")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("23_dmg2")
+}],
+"loop": 0,
+"name": &"damage",
+"speed": 6.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("24_run0")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("25_run1")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("26_run2")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("27_run3")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("28_run4")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("29_run5")
 }],
 "loop": 1,
-"name": &"kawarimi",
+"name": &"run",
+"speed": 10.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("30_sinal0")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("31_sinal1")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("32_sinal2")
+}],
+"loop": 0,
+"name": &"sinal_de_mao",
 "speed": 8.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("33_kaw0")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("34_kaw1")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("35_kaw2")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("36_kaw3")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("37_kaw4")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("38_kaw5")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("39_kaw6")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("40_kaw7")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("41_kaw8")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("42_kaw9")
+}],
+"loop": 0,
+"name": &"kawarimi",
+"speed": 10.0
 }]
