@@ -59,7 +59,7 @@ func _setup_dev_ui() -> void:
 		idx += 1
 		
 	infinite_mana_btn = CheckButton.new()
-	infinite_mana_btn.text = "Mana Infinita (Testes)"
+	infinite_mana_btn.text = "Mana Infinita (Showcase)"
 	parent.add_child(infinite_mana_btn)
 	parent.move_child(infinite_mana_btn, quick_battle_btn.get_index())
 
