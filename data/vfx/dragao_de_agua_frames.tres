@@ -1,0 +1,44 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" uid="uid://bio3j2agnpl4a" path="res://assets/characters/zabuza/Water Dragon/Dragon_0.png" id="1_drg0"]
+[ext_resource type="Texture2D" uid="uid://0mqoq1vwcxs8" path="res://assets/characters/zabuza/Water Dragon/Dragon_1.png" id="2_drg1"]
+[ext_resource type="Texture2D" uid="uid://c3jmika5dl63p" path="res://assets/characters/zabuza/Water Dragon/Dragon_2.png" id="3_drg2"]
+[ext_resource type="Texture2D" uid="uid://bld8tx0olbssl" path="res://assets/characters/zabuza/Water Dragon/Dragon_3.png" id="4_drg3"]
+[ext_resource type="Texture2D" uid="uid://c17qxtqkesvwm" path="res://assets/characters/zabuza/Water Dragon/Dragon_4.png" id="5_drg4"]
+[ext_resource type="Texture2D" uid="uid://djvk8rekjdbau" path="res://assets/characters/zabuza/Water Dragon/Dragon_5.png" id="6_drg5"]
+[ext_resource type="Texture2D" uid="uid://dej5l63k505po" path="res://assets/characters/zabuza/Water Dragon/Dragon_6.png" id="7_drg6"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_drg0")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("2_drg1")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("3_drg2")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("4_drg3")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("5_drg4")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("6_drg5")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("7_drg6")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 10.0
+}]

@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="AbilityData" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://src/core/ability_data.gd" id="1_abdt"]
+[ext_resource type="SpriteFrames" path="res://data/vfx/caixao_de_areia_frames.tres" id="2_coffin_vfx"]
+[ext_resource type="Texture2D" path="res://assets/characters/gaara/Golpe/Caixão de areia/Caixão de areia_46.png" id="3_coffin_icon"]
+
+[resource]
+script = ExtResource("1_abdt")
+id = "gaara_sand_coffin"
+name = "Sabaku Kyū: Caixão de Areia"
+description = "Envolve o inimigo em uma prisão de areia absoluta e o esmaga impiedosamente."
+icon = ExtResource("3_coffin_icon")
+required_element = 4
+element_cost = 2
+is_exhaust = false
+ability_type = 1
+target_type = 0
+scripts = Array[Dictionary]([{"trigger": "on_play", "effect": "damage", "value": 24, "combo": 1, "hits": 1}, {"trigger": "on_play", "effect": "shield", "value": 10}])
+animation_key = "sand_coffin"
+vfx_sprite_frames = ExtResource("2_coffin_vfx")
+delivery_type = 1
+projectile_color = Color(0.82, 0.68, 0.45, 1)
+projectile_speed = 900.0
+screen_shake_intensity = 9.0
+qte_difficulty = 0
+support_name = ""
+allowed_character_ids = Array[String](["gaara"])
+allowed_tags = Array[String]([])

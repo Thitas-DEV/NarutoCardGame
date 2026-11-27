@@ -1,0 +1,322 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" uid="uid://capdn7uwg6l4i" path="res://assets/characters/Haku/Idle/idle_0.png" id="1_idle0"]
+[ext_resource type="Texture2D" uid="uid://cn4k1264pfljy" path="res://assets/characters/Haku/Idle/idle_1.png" id="2_idle1"]
+[ext_resource type="Texture2D" uid="uid://dji58yj2df77n" path="res://assets/characters/Haku/Idle/idle_2.png" id="3_idle2"]
+[ext_resource type="Texture2D" uid="uid://d1nnvdnwvycfk" path="res://assets/characters/Haku/Idle/idle_3.png" id="4_idle3"]
+[ext_resource type="Texture2D" uid="uid://cuudqt0lrmmtj" path="res://assets/characters/Haku/Ataque/Ataque_0.png" id="5_atk0"]
+[ext_resource type="Texture2D" uid="uid://1yvvtab043x8" path="res://assets/characters/Haku/Ataque/Ataque_1.png" id="6_atk1"]
+[ext_resource type="Texture2D" uid="uid://duhcmkjkf6278" path="res://assets/characters/Haku/Ataque/Ataque_2.png" id="7_atk2"]
+[ext_resource type="Texture2D" uid="uid://c22jwuhbb01ig" path="res://assets/characters/Haku/Ataque/Ataque_3.png" id="8_atk3"]
+[ext_resource type="Texture2D" uid="uid://wfdg16qbg1b8" path="res://assets/characters/Haku/Ataque/Ataque_4.png" id="9_atk4"]
+[ext_resource type="Texture2D" uid="uid://c168elcx4b7wy" path="res://assets/characters/Haku/Ataque/Ataque_5.png" id="10_atk5"]
+[ext_resource type="Texture2D" uid="uid://cb6b7xk2ftrl7" path="res://assets/characters/Haku/Ataque/Ataque_6.png" id="11_atk6"]
+[ext_resource type="Texture2D" uid="uid://dirj20ggqjxpf" path="res://assets/characters/Haku/Ataque/Ataque_7.png" id="12_atk7"]
+[ext_resource type="Texture2D" uid="uid://k652ovf85oeu" path="res://assets/characters/Haku/Ataque/Ataque_8.png" id="13_atk8"]
+[ext_resource type="Texture2D" uid="uid://c8heb8hrh43nc" path="res://assets/characters/Haku/Guard/guard_0.png" id="14_grd0"]
+[ext_resource type="Texture2D" uid="uid://cfhtig4ythexs" path="res://assets/characters/Haku/Guard/guard_1.png" id="15_grd1"]
+[ext_resource type="Texture2D" uid="uid://dedria4hqsl1w" path="res://assets/characters/Haku/Guard/guard_2.png" id="16_grd2"]
+[ext_resource type="Texture2D" uid="uid://o7hwwxunint3" path="res://assets/characters/Haku/Run/run_0.png" id="17_run0"]
+[ext_resource type="Texture2D" uid="uid://cqb22iuy0peoo" path="res://assets/characters/Haku/Run/run_1.png" id="18_run1"]
+[ext_resource type="Texture2D" uid="uid://djtjsuvvjd4ii" path="res://assets/characters/Haku/Run/run_2.png" id="19_run2"]
+[ext_resource type="Texture2D" uid="uid://dj2duhipb0x5s" path="res://assets/characters/Haku/Run/run_3.png" id="20_run3"]
+[ext_resource type="Texture2D" uid="uid://w1wm4ktgwl4i" path="res://assets/characters/Haku/Run/run_4.png" id="21_run4"]
+[ext_resource type="Texture2D" uid="uid://cm63j0e2tuwp" path="res://assets/characters/Haku/Run/run_5.png" id="22_run5"]
+[ext_resource type="Texture2D" uid="uid://bwjoyh0b0htid" path="res://assets/characters/Haku/Ice/ice_1.png" id="23_ice1"]
+[ext_resource type="Texture2D" uid="uid://ct4ups4x53i6d" path="res://assets/effects/jutsus/substituicao/substitution_jutsu_sheet.png" id="24_sub_sheet"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_13hvk"]
+atlas = ExtResource("24_sub_sheet")
+region = Rect2(0, 0, 64, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p4o5u"]
+atlas = ExtResource("24_sub_sheet")
+region = Rect2(0, 96, 64, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fyun2"]
+atlas = ExtResource("24_sub_sheet")
+region = Rect2(0, 192, 64, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pf2dp"]
+atlas = ExtResource("24_sub_sheet")
+region = Rect2(0, 288, 64, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f2smm"]
+atlas = ExtResource("24_sub_sheet")
+region = Rect2(0, 384, 64, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xgykd"]
+atlas = ExtResource("24_sub_sheet")
+region = Rect2(0, 480, 64, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fe3dk"]
+atlas = ExtResource("24_sub_sheet")
+region = Rect2(0, 576, 64, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1n356"]
+atlas = ExtResource("24_sub_sheet")
+region = Rect2(0, 672, 64, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gomcq"]
+atlas = ExtResource("24_sub_sheet")
+region = Rect2(0, 768, 64, 96)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_idle0")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("2_idle1")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("3_idle2")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("4_idle3")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 6.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_atk0")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("6_atk1")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("7_atk2")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("8_atk3")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("9_atk4")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("10_atk5")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("11_atk6")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("12_atk7")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("13_atk8")
+}],
+"loop": 0,
+"name": &"attack",
+"speed": 12.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_atk0")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("6_atk1")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("7_atk2")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("8_atk3")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("9_atk4")
+}],
+"loop": 0,
+"name": &"senbon_throw",
+"speed": 10.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("14_grd0")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("23_ice1")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("5_atk0")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("6_atk1")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("7_atk2")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("8_atk3")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("9_atk4")
+}],
+"loop": 0,
+"name": &"ice_mirrors",
+"speed": 9.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("14_grd0")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("15_grd1")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("16_grd2")
+}],
+"loop": 0,
+"name": &"guard",
+"speed": 6.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("14_grd0")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("15_grd1")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("16_grd2")
+}],
+"loop": 0,
+"name": &"defense",
+"speed": 6.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("14_grd0")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("15_grd1")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("16_grd2")
+}],
+"loop": 0,
+"name": &"kunai_defense",
+"speed": 6.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("14_grd0")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("15_grd1")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("16_grd2")
+}],
+"loop": 0,
+"name": &"damage",
+"speed": 6.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("17_run0")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("18_run1")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("19_run2")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("20_run3")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("21_run4")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("22_run5")
+}],
+"loop": 1,
+"name": &"run",
+"speed": 10.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_13hvk")
+},
+{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p4o5u")
+},
+{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fyun2")
+},
+{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pf2dp")
+},
+{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f2smm")
+},
+{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xgykd")
+},
+{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fe3dk")
+},
+{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1n356")
+},
+{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gomcq")
+}],
+"loop": 0,
+"name": &"kawarimi",
+"speed": 10.0
+}]

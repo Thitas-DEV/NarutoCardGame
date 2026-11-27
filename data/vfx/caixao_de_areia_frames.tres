@@ -1,0 +1,64 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" uid="uid://vw1fludm4tp6" path="res://assets/characters/gaara/Golpe/Caixão de areia/Caixão de areia_0.png" id="1_cx0"]
+[ext_resource type="Texture2D" uid="uid://cjo0lhooonubx" path="res://assets/characters/gaara/Golpe/Caixão de areia/Caixão de areia_1.png" id="2_cx1"]
+[ext_resource type="Texture2D" uid="uid://hlylit1ibugi" path="res://assets/characters/gaara/Golpe/Caixão de areia/Caixão de areia_2.png" id="3_cx2"]
+[ext_resource type="Texture2D" uid="uid://cu8l04imxo17q" path="res://assets/characters/gaara/Golpe/Caixão de areia/Caixão de areia_67.png" id="4_cx67"]
+[ext_resource type="Texture2D" uid="uid://cvfy6boi2fv4x" path="res://assets/characters/gaara/Golpe/Caixão de areia/Caixão de areia_3.png" id="5_cx3"]
+[ext_resource type="Texture2D" uid="uid://c45n3vejexlhl" path="res://assets/characters/gaara/Golpe/Caixão de areia/Caixão de areia_4.png" id="6_cx4"]
+[ext_resource type="Texture2D" uid="uid://ctsika2lurc0n" path="res://assets/characters/gaara/Golpe/Caixão de areia/Caixão de areia_5.png" id="7_cx5"]
+[ext_resource type="Texture2D" uid="uid://xrdc81lmfb80" path="res://assets/characters/gaara/Golpe/Caixão de areia/Caixão de areia_6.png" id="8_cx6"]
+[ext_resource type="Texture2D" uid="uid://bnjthgesjadrt" path="res://assets/characters/gaara/Golpe/Caixão de areia/Caixão de areia_46.png" id="9_cx46"]
+[ext_resource type="Texture2D" uid="uid://cc1mwum6iojtp" path="res://assets/characters/gaara/Golpe/Caixão de areia/Caixão de areia_7.png" id="10_cx7"]
+[ext_resource type="Texture2D" uid="uid://bus7gf2da210k" path="res://assets/characters/gaara/Golpe/Caixão de areia/Caixão de areia_8.png" id="11_cx8"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_cx0")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("2_cx1")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("3_cx2")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("4_cx67")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("5_cx3")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("6_cx4")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("7_cx5")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("8_cx6")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("9_cx46")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("10_cx7")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("11_cx8")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 11.0
+}]

@@ -1,0 +1,69 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" uid="uid://fpewx1usfkfc" path="res://assets/characters/gaara/Golpe/Lança de Areia/Lança_0.png" id="1_sp0"]
+[ext_resource type="Texture2D" uid="uid://b45tfpcdd5a65" path="res://assets/characters/gaara/Golpe/Lança de Areia/Lança_1.png" id="2_sp1"]
+[ext_resource type="Texture2D" uid="uid://4103psoghgfv" path="res://assets/characters/gaara/Golpe/Lança de Areia/Lança_2.png" id="3_sp2"]
+[ext_resource type="Texture2D" uid="uid://uv2ytb65oou1" path="res://assets/characters/gaara/Golpe/Lança de Areia/Lança_3.png" id="4_sp3"]
+[ext_resource type="Texture2D" uid="uid://bjhdeddfk64im" path="res://assets/characters/gaara/Golpe/Lança de Areia/Lança_4.png" id="5_sp4"]
+[ext_resource type="Texture2D" uid="uid://cbsme7j3f8xjt" path="res://assets/characters/gaara/Golpe/Lança de Areia/Lança_5.png" id="6_sp5"]
+[ext_resource type="Texture2D" uid="uid://be5qtf7qqakj8" path="res://assets/characters/gaara/Golpe/Lança de Areia/Lança_6.png" id="7_sp6"]
+[ext_resource type="Texture2D" uid="uid://diulxh4rjo6ef" path="res://assets/characters/gaara/Golpe/Lança de Areia/Lança_7.png" id="8_sp7"]
+[ext_resource type="Texture2D" uid="uid://8rgw6m48xlsy" path="res://assets/characters/gaara/Golpe/Lança de Areia/Lança_8.png" id="9_sp8"]
+[ext_resource type="Texture2D" uid="uid://ckk5ikx2egkxs" path="res://assets/characters/gaara/Golpe/Lança de Areia/Lança_9.png" id="10_sp9"]
+[ext_resource type="Texture2D" uid="uid://bxvi4w1mrmjgs" path="res://assets/characters/gaara/Golpe/Lança de Areia/Lança_10.png" id="11_sp10"]
+[ext_resource type="Texture2D" uid="uid://dbksfcxe06rsn" path="res://assets/characters/gaara/Golpe/Lança de Areia/Lança_11.png" id="12_sp11"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_sp0")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("2_sp1")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("3_sp2")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("4_sp3")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("5_sp4")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("6_sp5")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("7_sp6")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("8_sp7")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("9_sp8")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("10_sp9")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("11_sp10")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("12_sp11")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 24.0
+}]

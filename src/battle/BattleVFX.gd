@@ -17,6 +17,7 @@ var active_summons: Array[Dictionary] = []
 var active_explosions: Array[Dictionary] = []
 const PAREDE_DE_LAMA_FRAMES = preload("res://data/vfx/parede_de_lama_frames.tres")
 const BOLA_DE_FOGO_FRAMES = preload("res://data/vfx/bola_de_fogo_frames.tres")
+const DRAGAO_DE_AGUA_FRAMES = preload("res://data/vfx/dragao_de_agua_frames.tres")
 
 func _ready() -> void:
 	z_index = 20 # Renderiza acima dos personagens
@@ -137,10 +138,50 @@ func spawn_projectile(start_pos: Vector2, end_pos: Vector2, ability: AbilityData
 	var dist = start_pos.distance_to(end_pos)
 	var speed = ability.projectile_speed if ability.projectile_speed > 0 else 900.0
 	
-	var is_fireball = (ability != null and (ability.id == "katon_gokakyu" or ability.required_element == ChakraElement.Type.FIRE or ability.animation_key in ["katon", "katon_multi"]))
+	var is_fireball = (ability != null and (ability.id == "katon_gokakyu" or ability.required_element == ChakraElement.Type.FIRE or ability.animation_key in ["katon", "katon_multi", "fireball"]))
+	var is_water_dragon = (ability != null and (ability.id == "suiton_suiryuudan" or ability.animation_key in ["water_dragon", "suiton"]))
+	var is_sand_coffin = (ability != null and (ability.id == "gaara_sand_coffin" or ability.animation_key in ["sand_coffin", "caixao_de_areia"]))
 	var sprite_node: AnimatedSprite2D = null
 	
-	if is_fireball:
+	# O Dragão de Água e o Caixão de Areia surgem diretamente no inimigo (end_pos) em vez de viajar pelo campo
+	if is_water_dragon or is_sand_coffin:
+		sprite_node = AnimatedSprite2D.new()
+		sprite_node.sprite_frames = ability.vfx_sprite_frames if (ability != null and ability.vfx_sprite_frames != null) else DRAGAO_DE_AGUA_FRAMES
+		sprite_node.animation = "default"
+		sprite_node.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
+		sprite_node.flip_h = (end_pos.x < start_pos.x)
+		sprite_node.position = end_pos
+		sprite_node.z_index = 10
+		add_child(sprite_node)
+		sprite_node.play("default")
+		
+		var hit_delay = 0.55 if is_sand_coffin else 0.35
+		var end_delay = 0.45 if is_sand_coffin else 0.35
+		var tw = create_tween()
+		tw.tween_interval(hit_delay)
+		tw.tween_callback(func():
+			_spawn_explosion(end_pos, ability.projectile_color if ability != null else Color(0.2, 0.65, 1.0), 55.0)
+			if on_impact.is_valid():
+				on_impact.call()
+		)
+		tw.tween_interval(end_delay)
+		tw.tween_callback(func():
+			if is_instance_valid(sprite_node):
+				sprite_node.queue_free()
+		)
+		return
+	
+	if ability != null and ability.vfx_sprite_frames != null:
+		sprite_node = AnimatedSprite2D.new()
+		sprite_node.sprite_frames = ability.vfx_sprite_frames
+		sprite_node.animation = "default"
+		sprite_node.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
+		sprite_node.flip_h = (end_pos.x < start_pos.x)
+		sprite_node.position = start_pos
+		sprite_node.z_index = 10
+		add_child(sprite_node)
+		sprite_node.play("default")
+	elif is_fireball:
 		sprite_node = AnimatedSprite2D.new()
 		sprite_node.sprite_frames = BOLA_DE_FOGO_FRAMES
 		sprite_node.animation = "default"

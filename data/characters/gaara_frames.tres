@@ -1,110 +1,527 @@
 [gd_resource type="SpriteFrames" format=3 uid="uid://cpu4wh2cxwthl"]
 
-[ext_resource type="Texture2D" uid="uid://dofkj66phn1hh" path="res://assets/characters/naruto/naruto/narut shipudeo/naruto senin/golpear/arriba/arriba 2.bmp" id="1_y5tqe"]
-[ext_resource type="Texture2D" uid="uid://bo8f4t24i1sgq" path="res://assets/characters/naruto/naruto/narut shipudeo/naruto senin/golpear/arriba/arriba 3.bmp" id="2_h5gg0"]
-[ext_resource type="Texture2D" uid="uid://drmnkpc7wwobe" path="res://assets/characters/naruto/naruto/narut shipudeo/naruto senin/golpear/arriba/arriba 4.bmp" id="3_24081"]
-[ext_resource type="Texture2D" uid="uid://pj6ddb4mg4hs" path="res://assets/characters/naruto/naruto/narut shipudeo/naruto senin/golpear/arriba/arriba.bmp" id="4_m6s8u"]
-[ext_resource type="Texture2D" uid="uid://ct4ups4x53i6d" path="res://assets/effects/jutsus/substituicao/substitution_jutsu_sheet.png" id="5_h5gg0"]
+[ext_resource type="Texture2D" uid="uid://bktvu0oxg4w3f" path="res://assets/characters/gaara/idle/idle_7.png" id="1_idle7"]
+[ext_resource type="Texture2D" uid="uid://yd26ul81uoxa" path="res://assets/characters/gaara/idle/idle_8.png" id="2_idle8"]
+[ext_resource type="Texture2D" uid="uid://lljftclew4vi" path="res://assets/characters/gaara/idle/idle_9.png" id="3_idle9"]
+[ext_resource type="Texture2D" uid="uid://c6asf12vevbi1" path="res://assets/characters/gaara/idle/idle_10_8.png" id="4_idle10"]
+[ext_resource type="Texture2D" uid="uid://6e08vf7cg477" path="res://assets/characters/gaara/run/run_10.png" id="5_run10"]
+[ext_resource type="Texture2D" uid="uid://kexng1xyfevl" path="res://assets/characters/gaara/run/run_11.png" id="6_run11"]
+[ext_resource type="Texture2D" uid="uid://c5h1o54vgqowh" path="res://assets/characters/gaara/run/run_12.png" id="7_run12"]
+[ext_resource type="Texture2D" uid="uid://bln1gx35x3ol" path="res://assets/characters/gaara/run/run_13.png" id="8_run13"]
+[ext_resource type="Texture2D" uid="uid://lrlk2wb7c3j4" path="res://assets/characters/gaara/run/run_14.png" id="9_run14"]
+[ext_resource type="Texture2D" uid="uid://dkkikall5j6jb" path="res://assets/characters/gaara/run/run_15.png" id="10_run15"]
+[ext_resource type="Texture2D" uid="uid://dne4a1irl7p2n" path="res://assets/characters/gaara/Animação Golpe/Areia/areia_124.png" id="11_areia124"]
+[ext_resource type="Texture2D" uid="uid://c8jwosmohgosm" path="res://assets/characters/gaara/Animação Golpe/Areia/areia_125.png" id="12_areia125"]
+[ext_resource type="Texture2D" uid="uid://ps3xwb48swt" path="res://assets/characters/gaara/Animação Golpe/Areia/areia_126.png" id="13_areia126"]
+[ext_resource type="Texture2D" uid="uid://di1qdeqybd3sh" path="res://assets/characters/gaara/Animação Golpe/Areia/areia_127.png" id="14_areia127"]
+[ext_resource type="Texture2D" uid="uid://dmrcao5wp7n5r" path="res://assets/characters/gaara/Animação Golpe/Areia/areia_128.png" id="15_areia128"]
+[ext_resource type="Texture2D" uid="uid://b7h2y05gkgwlo" path="res://assets/characters/gaara/Animação Golpe/Areia/areia_129.png" id="16_areia129"]
+[ext_resource type="Texture2D" uid="uid://8sh4bh1hceld" path="res://assets/characters/gaara/Animação Golpe/Areia/areia_130.png" id="17_areia130"]
+[ext_resource type="Texture2D" uid="uid://tf5dwp0rfcoj" path="res://assets/characters/gaara/Animação Golpe/Areia/areia_131.png" id="18_areia131"]
+[ext_resource type="Texture2D" uid="uid://b7ug5jxe0v17i" path="res://assets/characters/gaara/Animação Golpe/Areia/areia_132.png" id="19_areia132"]
+[ext_resource type="Texture2D" uid="uid://qxikhiires54" path="res://assets/characters/gaara/Animação Golpe/Areia/areia_133.png" id="20_areia133"]
+[ext_resource type="Texture2D" uid="uid://dnvrfo7ib8c6m" path="res://assets/characters/gaara/Animação Golpe/Areia/areia_134.png" id="21_areia134"]
+[ext_resource type="Texture2D" uid="uid://b6f8f3p3hfbkk" path="res://assets/characters/gaara/Animação Golpe/Caixão de areia/Animation Caixão de areia_112.png" id="22_cx112"]
+[ext_resource type="Texture2D" uid="uid://diy0m3og48d7w" path="res://assets/characters/gaara/Animação Golpe/Caixão de areia/Animation Caixão de areia_113.png" id="23_cx113"]
+[ext_resource type="Texture2D" uid="uid://btcdpujsmvw6e" path="res://assets/characters/gaara/Animação Golpe/Caixão de areia/Animation Caixão de areia_114.png" id="24_cx114"]
+[ext_resource type="Texture2D" uid="uid://cah0ccv80k04k" path="res://assets/characters/gaara/Animação Golpe/Caixão de areia/Animation Caixão de areia_115.png" id="25_cx115"]
+[ext_resource type="Texture2D" uid="uid://ha4gakxvny2s" path="res://assets/characters/gaara/Animação Golpe/Caixão de areia/Animation Caixão de areia_116.png" id="26_cx116"]
+[ext_resource type="Texture2D" uid="uid://ca7oq4a2o8q3w" path="res://assets/characters/gaara/Animação Golpe/Caixão de areia/Animation Caixão de areia_117.png" id="27_cx117"]
+[ext_resource type="Texture2D" uid="uid://b1nmy06uasdwg" path="res://assets/characters/gaara/Damage/damage_21.png" id="28_dmg21"]
+[ext_resource type="Texture2D" uid="uid://danjud3t5h25s" path="res://assets/characters/gaara/Damage/damage_22.png" id="29_dmg22"]
+[ext_resource type="Texture2D" uid="uid://dcd6xm38kuw6b" path="res://assets/characters/gaara/Damage/damage_23.png" id="30_dmg23"]
+[ext_resource type="Texture2D" uid="uid://hwur3jxc3vdv" path="res://assets/characters/gaara/Damage/damage_24.png" id="31_dmg24"]
+[ext_resource type="Texture2D" uid="uid://b70eim1w3frm7" path="res://assets/characters/gaara/Damage/damage_25.png" id="32_dmg25"]
+[ext_resource type="Texture2D" uid="uid://cgudiudqkrhcj" path="res://assets/characters/gaara/Damage/damage_26.png" id="33_dmg26"]
+[ext_resource type="Texture2D" uid="uid://c7gvdg7eihkkt" path="res://assets/characters/gaara/Damage/damage_27.png" id="34_dmg27"]
+[ext_resource type="Texture2D" uid="uid://durn0ul34s2ba" path="res://assets/characters/gaara/Damage/damage_28.png" id="35_dmg28"]
+[ext_resource type="Texture2D" uid="uid://hy4rpq6lhh14" path="res://assets/characters/gaara/Damage/damage_29.png" id="36_dmg29"]
+[ext_resource type="Texture2D" uid="uid://7e5ymi6cl1bh" path="res://assets/characters/gaara/Damage/damage_30.png" id="37_dmg30"]
+[ext_resource type="Texture2D" uid="uid://dpjdvi26heie5" path="res://assets/characters/gaara/Damage/damage_31.png" id="38_dmg31"]
+[ext_resource type="Texture2D" uid="uid://bqsbtrlnpb80" path="res://assets/characters/gaara/Damage/damage_32.png" id="39_dmg32"]
+[ext_resource type="Texture2D" uid="uid://dt88bp2blowgd" path="res://assets/characters/gaara/Animação Golpe/Lança de Areia/Lança_127.png" id="41_lanca127"]
+[ext_resource type="Texture2D" uid="uid://ck07gifbd8vr3" path="res://assets/characters/gaara/Animação Golpe/Lança de Areia/Lança_128.png" id="42_lanca128"]
+[ext_resource type="Texture2D" uid="uid://d3w0bo7m4w7ty" path="res://assets/characters/gaara/Animação Golpe/Lança de Areia/Lança_129.png" id="43_lanca129"]
+[ext_resource type="Texture2D" uid="uid://obfabeqaay6g" path="res://assets/characters/gaara/Animação Golpe/Lança de Areia/Lança_130.png" id="44_lanca130"]
+[ext_resource type="Texture2D" uid="uid://of1i13ryl3p1" path="res://assets/characters/gaara/Animação Golpe/Lança de Areia/Lança_131.png" id="45_lanca131"]
+[ext_resource type="Texture2D" uid="uid://ct4ups4x53i6d" path="res://assets/effects/jutsus/substituicao/substitution_jutsu_sheet.png" id="40_sub_sheet"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_13hvk"]
-atlas = ExtResource("5_h5gg0")
+atlas = ExtResource("40_sub_sheet")
 region = Rect2(0, 0, 64, 96)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_p4o5u"]
-atlas = ExtResource("5_h5gg0")
+atlas = ExtResource("40_sub_sheet")
 region = Rect2(0, 96, 64, 96)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_fyun2"]
-atlas = ExtResource("5_h5gg0")
+atlas = ExtResource("40_sub_sheet")
 region = Rect2(0, 192, 64, 96)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_pf2dp"]
-atlas = ExtResource("5_h5gg0")
+atlas = ExtResource("40_sub_sheet")
 region = Rect2(0, 288, 64, 96)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_f2smm"]
-atlas = ExtResource("5_h5gg0")
+atlas = ExtResource("40_sub_sheet")
 region = Rect2(0, 384, 64, 96)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_xgykd"]
-atlas = ExtResource("5_h5gg0")
+atlas = ExtResource("40_sub_sheet")
 region = Rect2(0, 480, 64, 96)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_fe3dk"]
-atlas = ExtResource("5_h5gg0")
+atlas = ExtResource("40_sub_sheet")
 region = Rect2(0, 576, 64, 96)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_1n356"]
-atlas = ExtResource("5_h5gg0")
+atlas = ExtResource("40_sub_sheet")
 region = Rect2(0, 672, 64, 96)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_gomcq"]
-atlas = ExtResource("5_h5gg0")
+atlas = ExtResource("40_sub_sheet")
 region = Rect2(0, 768, 64, 96)
 
 [resource]
 animations = [{
-"frames": [],
-"loop": 1,
-"name": &"attack",
-"speed": 5.0
-}, {
-"frames": [],
-"loop": 1,
-"name": &"chidori",
-"speed": 5.0
-}, {
-"frames": [],
-"loop": 1,
-"name": &"damage",
-"speed": 5.0
-}, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("1_y5tqe")
-}, {
+"texture": ExtResource("1_idle7")
+},
+{
 "duration": 1.0,
-"texture": ExtResource("2_h5gg0")
-}, {
+"texture": ExtResource("2_idle8")
+},
+{
 "duration": 1.0,
-"texture": ExtResource("3_24081")
-}, {
+"texture": ExtResource("3_idle9")
+},
+{
 "duration": 1.0,
-"texture": ExtResource("4_m6s8u")
+"texture": ExtResource("4_idle10")
 }],
 "loop": 1,
 "name": &"idle",
-"speed": 5.0
-}, {
+"speed": 6.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_areia124")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("12_areia125")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("13_areia126")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("14_areia127")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("15_areia128")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("16_areia129")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("17_areia130")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("18_areia131")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("19_areia132")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("20_areia133")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("21_areia134")
+}],
+"loop": 0,
+"name": &"attack",
+"speed": 12.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_areia124")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("12_areia125")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("13_areia126")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("14_areia127")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("15_areia128")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("16_areia129")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("17_areia130")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("18_areia131")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("19_areia132")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("20_areia133")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("21_areia134")
+}],
+"loop": 0,
+"name": &"sand_attack",
+"speed": 12.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("41_lanca127")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("42_lanca128")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("43_lanca129")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("44_lanca130")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("45_lanca131")
+}],
+"loop": 0,
+"name": &"sand_spear",
+"speed": 9.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("41_lanca127")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("42_lanca128")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("43_lanca129")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("44_lanca130")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("45_lanca131")
+}],
+"loop": 0,
+"name": &"lanca_de_areia",
+"speed": 9.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("22_cx112")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("23_cx113")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("24_cx114")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("25_cx115")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("26_cx116")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("27_cx117")
+}],
+"loop": 0,
+"name": &"sand_coffin",
+"speed": 8.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("22_cx112")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("23_cx113")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("24_cx114")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("25_cx115")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("26_cx116")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("27_cx117")
+}],
+"loop": 0,
+"name": &"caixao_de_areia",
+"speed": 8.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("22_cx112")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("23_cx113")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("24_cx114")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("25_cx115")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("26_cx116")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("27_cx117")
+}],
+"loop": 0,
+"name": &"chidori",
+"speed": 8.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("22_cx112")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("23_cx113")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("24_cx114")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("25_cx115")
+}],
+"loop": 0,
+"name": &"guard",
+"speed": 7.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("22_cx112")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("23_cx113")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("24_cx114")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("25_cx115")
+}],
+"loop": 0,
+"name": &"defense",
+"speed": 7.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("22_cx112")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("23_cx113")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("24_cx114")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("25_cx115")
+}],
+"loop": 0,
+"name": &"kunai_defense",
+"speed": 7.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("28_dmg21")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("29_dmg22")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("30_dmg23")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("31_dmg24")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("32_dmg25")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("33_dmg26")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("34_dmg27")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("35_dmg28")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("36_dmg29")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("37_dmg30")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("38_dmg31")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("39_dmg32")
+}],
+"loop": 0,
+"name": &"damage",
+"speed": 10.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_run10")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("6_run11")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("7_run12")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("8_run13")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("9_run14")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("10_run15")
+}],
+"loop": 1,
+"name": &"run",
+"speed": 10.0
+},
+{
 "frames": [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_13hvk")
-}, {
+},
+{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_p4o5u")
-}, {
+},
+{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_fyun2")
-}, {
+},
+{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_pf2dp")
-}, {
+},
+{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_f2smm")
-}, {
+},
+{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_xgykd")
-}, {
+},
+{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_fe3dk")
-}, {
+},
+{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_1n356")
-}, {
+},
+{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_gomcq")
 }],
-"loop": 1,
+"loop": 0,
 "name": &"kawarimi",
-"speed": 8.0
+"speed": 10.0
 }]

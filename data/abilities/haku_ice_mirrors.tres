@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="AbilityData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://src/core/ability_data.gd" id="1_abdt"]
+[ext_resource type="Texture2D" path="res://assets/characters/Haku/Ice/ice_1.png" id="2_ice_tex"]
+
+[resource]
+script = ExtResource("1_abdt")
+id = "haku_ice_mirrors"
+name = "Hyōton: Espelhos de Cristal de Gelo"
+description = "Materializa espelhos de gelo ao redor do alvo e dispara uma chuva mortal de senbons em velocidade extrema."
+icon = ExtResource("2_ice_tex")
+required_element = 1
+element_cost = 2
+is_exhaust = false
+ability_type = 1
+target_type = 0
+scripts = Array[Dictionary]([{"trigger": "on_play", "effect": "damage", "value": 20, "combo": 2, "hits": 3}, {"trigger": "on_play", "effect": "shield", "value": 10}])
+animation_key = "ice_mirrors"
+delivery_type = 1
+projectile_texture = ExtResource("2_ice_tex")
+projectile_color = Color(0.55, 0.88, 1, 1)
+projectile_speed = 1150.0
+screen_shake_intensity = 7.0
+qte_difficulty = 0
+support_name = ""
+allowed_character_ids = Array[String](["haku"])
+allowed_tags = Array[String]([])
