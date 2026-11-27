@@ -141,10 +141,11 @@ func spawn_projectile(start_pos: Vector2, end_pos: Vector2, ability: AbilityData
 	var is_fireball = (ability != null and (ability.id == "katon_gokakyu" or ability.required_element == ChakraElement.Type.FIRE or ability.animation_key in ["katon", "katon_multi", "fireball"]))
 	var is_water_dragon = (ability != null and (ability.id == "suiton_suiryuudan" or ability.animation_key in ["water_dragon", "suiton"]))
 	var is_sand_coffin = (ability != null and (ability.id == "gaara_sand_coffin" or ability.animation_key in ["sand_coffin", "caixao_de_areia"]))
+	var is_snake_summon = (ability != null and (ability.id == "orochimaru_snake_summon" or ability.animation_key in ["snake_summon", "invocacao_cobra"]))
 	var sprite_node: AnimatedSprite2D = null
 	
-	# O Dragão de Água e o Caixão de Areia surgem diretamente no inimigo (end_pos) em vez de viajar pelo campo
-	if is_water_dragon or is_sand_coffin:
+	# O Dragão de Água, o Caixão de Areia e a Invocação da Serpente surgem diretamente no inimigo (end_pos)
+	if is_water_dragon or is_sand_coffin or is_snake_summon:
 		sprite_node = AnimatedSprite2D.new()
 		sprite_node.sprite_frames = ability.vfx_sprite_frames if (ability != null and ability.vfx_sprite_frames != null) else DRAGAO_DE_AGUA_FRAMES
 		sprite_node.animation = "default"
@@ -155,8 +156,8 @@ func spawn_projectile(start_pos: Vector2, end_pos: Vector2, ability: AbilityData
 		add_child(sprite_node)
 		sprite_node.play("default")
 		
-		var hit_delay = 0.55 if is_sand_coffin else 0.35
-		var end_delay = 0.45 if is_sand_coffin else 0.35
+		var hit_delay = 0.55 if (is_sand_coffin or is_snake_summon) else 0.35
+		var end_delay = 0.45 if (is_sand_coffin or is_snake_summon) else 0.35
 		var tw = create_tween()
 		tw.tween_interval(hit_delay)
 		tw.tween_callback(func():

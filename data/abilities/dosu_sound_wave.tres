@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="AbilityData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://src/core/ability_data.gd" id="1_abdt"]
+[ext_resource type="Texture2D" path="res://assets/characters/Dosu/Golpe/Ataque de som/ataque com som_25.png" id="2_icon"]
+
+[resource]
+script = ExtResource("1_abdt")
+id = "dosu_sound_wave"
+name = "Broca de Ressonância Sonora"
+description = "Canaliza vibrações sonoras de alta frequência pela manopla para atingir o ouvido interno do inimigo."
+icon = ExtResource("2_icon")
+required_element = 3
+element_cost = 2
+is_exhaust = false
+ability_type = 1
+target_type = 0
+scripts = Array[Dictionary]([{"trigger": "on_play", "effect": "damage", "value": 24, "combo": 2, "hits": 2}])
+animation_key = "sound_attack"
+delivery_type = 0
+screen_shake_intensity = 9.0
+qte_difficulty = 0
+support_name = ""
+allowed_character_ids = Array[String](["dosu"])
+allowed_tags = Array[String]([])

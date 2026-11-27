@@ -1,12 +1,15 @@
-[gd_resource type="Resource" script_class="AbilityData" load_steps=2 format=3]
+[gd_resource type="Resource" script_class="AbilityData" format=3]
 
 [ext_resource type="Script" path="res://src/core/ability_data.gd" id="1_abdt"]
+
+[ext_resource type="Texture2D" path="res://assets/cards/holder_triplo.png" id="2_card_icon"]
 
 [resource]
 script = ExtResource("1_abdt")
 id = "holder_triplo"
 name = "Holder: Combo Triplo"
 description = "Espaço de combo para 3 golpes de Taijutsu. Executa uma sequência com -10% de vigor e acúmulo de +10% de dano consecutivo."
+icon = ExtResource("2_card_icon")
 required_element = 0
 element_cost = 0
 vigor_cost = 0

@@ -1,0 +1,84 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" uid="uid://cgrtah627j42e" path="res://assets/characters/orochimaru/Golpe/Invocação Cobra/invocação cobra_0.png" id="1_snk0"]
+[ext_resource type="Texture2D" uid="uid://cwig036cl0cw5" path="res://assets/characters/orochimaru/Golpe/Invocação Cobra/invocação cobra_1.png" id="2_snk1"]
+[ext_resource type="Texture2D" uid="uid://gsqcr0v0xhea" path="res://assets/characters/orochimaru/Golpe/Invocação Cobra/invocação cobra_2.png" id="3_snk2"]
+[ext_resource type="Texture2D" uid="uid://cwjtp0hbgc0kb" path="res://assets/characters/orochimaru/Golpe/Invocação Cobra/invocação cobra_3.png" id="4_snk3"]
+[ext_resource type="Texture2D" uid="uid://crgonytx16yf3" path="res://assets/characters/orochimaru/Golpe/Invocação Cobra/invocação cobra_4.png" id="5_snk4"]
+[ext_resource type="Texture2D" uid="uid://cl0obdb6bc61w" path="res://assets/characters/orochimaru/Golpe/Invocação Cobra/invocação cobra_5.png" id="6_snk5"]
+[ext_resource type="Texture2D" uid="uid://ds4fu1hvlbpeo" path="res://assets/characters/orochimaru/Golpe/Invocação Cobra/invocação cobra_6.png" id="7_snk6"]
+[ext_resource type="Texture2D" uid="uid://dogm53elb5kf5" path="res://assets/characters/orochimaru/Golpe/Invocação Cobra/invocação cobra_7.png" id="8_snk7"]
+[ext_resource type="Texture2D" uid="uid://cejv7vjv7jmf4" path="res://assets/characters/orochimaru/Golpe/Invocação Cobra/invocação cobra_8.png" id="9_snk8"]
+[ext_resource type="Texture2D" uid="uid://bkp1tjb7gtk14" path="res://assets/characters/orochimaru/Golpe/Invocação Cobra/invocação cobra_9.png" id="10_snk9"]
+[ext_resource type="Texture2D" uid="uid://c1riy62bf7c0v" path="res://assets/characters/orochimaru/Golpe/Invocação Cobra/invocação cobra_10.png" id="11_snk10"]
+[ext_resource type="Texture2D" uid="uid://c4wwgd0b5ygvq" path="res://assets/characters/orochimaru/Golpe/Invocação Cobra/invocação cobra_11.png" id="12_snk11"]
+[ext_resource type="Texture2D" uid="uid://ba1k6e77a3sfq" path="res://assets/characters/orochimaru/Golpe/Invocação Cobra/invocação cobra_12.png" id="13_snk12"]
+[ext_resource type="Texture2D" uid="uid://c0rgnfkoxy46g" path="res://assets/characters/orochimaru/Golpe/Invocação Cobra/invocação cobra_13.png" id="14_snk13"]
+[ext_resource type="Texture2D" uid="uid://d1l14ps01lm5i" path="res://assets/characters/orochimaru/Golpe/Invocação Cobra/invocação cobra_14.png" id="15_snk14"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_snk0")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("2_snk1")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("3_snk2")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("4_snk3")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("5_snk4")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("6_snk5")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("7_snk6")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("8_snk7")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("9_snk8")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("10_snk9")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("11_snk10")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("12_snk11")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("13_snk12")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("14_snk13")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("15_snk14")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 15.0
+}]

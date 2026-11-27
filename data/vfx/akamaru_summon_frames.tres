@@ -1,0 +1,44 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/characters/kiba/Golpe/Akamaru/Invocação/invocação_0.png" id="ak_0"]
+[ext_resource type="Texture2D" path="res://assets/characters/kiba/Golpe/Akamaru/Invocação/invocação_1.png" id="ak_1"]
+[ext_resource type="Texture2D" path="res://assets/characters/kiba/Golpe/Akamaru/Invocação/invocação_2.png" id="ak_2"]
+[ext_resource type="Texture2D" path="res://assets/characters/kiba/Golpe/Akamaru/Invocação/invocação_3.png" id="ak_3"]
+[ext_resource type="Texture2D" path="res://assets/characters/kiba/Golpe/Akamaru/Invocação/invocação_4.png" id="ak_4"]
+[ext_resource type="Texture2D" path="res://assets/characters/kiba/Golpe/Akamaru/Invocação/invocação_8.png" id="ak_8"]
+[ext_resource type="Texture2D" path="res://assets/characters/kiba/Golpe/Akamaru/Invocação/invocação_9.png" id="ak_9"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("ak_0")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("ak_1")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("ak_2")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("ak_3")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("ak_4")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("ak_8")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("ak_9")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]

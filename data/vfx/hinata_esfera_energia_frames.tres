@@ -1,0 +1,26 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/characters/hinata/ataque/Circulo de golpe/Esfera de energia_0.png" id="esf_0"]
+[ext_resource type="Texture2D" path="res://assets/characters/hinata/ataque/Circulo de golpe/Esfera de energia_1.png" id="esf_1"]
+[ext_resource type="Texture2D" path="res://assets/characters/hinata/ataque/Circulo de golpe/Esfera de energia_2.png" id="esf_2"]
+[ext_resource type="Texture2D" path="res://assets/characters/hinata/ataque/Circulo de golpe/Esfera de energia_3.png" id="esf_3"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("esf_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("esf_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("esf_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("esf_3")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 12.0
+}]

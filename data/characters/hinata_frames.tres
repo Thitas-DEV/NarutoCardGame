@@ -1,0 +1,313 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/characters/hinata/idle/idle_0.png" id="idle_0"]
+[ext_resource type="Texture2D" path="res://assets/characters/hinata/idle/idle_1.png" id="idle_1"]
+[ext_resource type="Texture2D" path="res://assets/characters/hinata/idle/idle_2.png" id="idle_2"]
+[ext_resource type="Texture2D" path="res://assets/characters/hinata/idle/idle_3.png" id="idle_3"]
+[ext_resource type="Texture2D" path="res://assets/characters/hinata/run/run_0.png" id="run_0"]
+[ext_resource type="Texture2D" path="res://assets/characters/hinata/run/run_1.png" id="run_1"]
+[ext_resource type="Texture2D" path="res://assets/characters/hinata/run/run_2.png" id="run_2"]
+[ext_resource type="Texture2D" path="res://assets/characters/hinata/run/run_4.png" id="run_4"]
+[ext_resource type="Texture2D" path="res://assets/characters/hinata/run/run_5.png" id="run_5"]
+[ext_resource type="Texture2D" path="res://assets/characters/hinata/run/run_6.png" id="run_6"]
+[ext_resource type="Texture2D" path="res://assets/characters/hinata/guard/guard_0.png" id="grd_0"]
+[ext_resource type="Texture2D" path="res://assets/characters/hinata/guard/guard_1.png" id="grd_1"]
+[ext_resource type="Texture2D" path="res://assets/characters/hinata/ataque/ataque/ataque_0.png" id="atk_0"]
+[ext_resource type="Texture2D" path="res://assets/characters/hinata/ataque/ataque/ataque_1.png" id="atk_1"]
+[ext_resource type="Texture2D" path="res://assets/characters/hinata/ataque/ataque/ataque_2.png" id="atk_2"]
+[ext_resource type="Texture2D" path="res://assets/characters/hinata/ataque/ataque/ataque_3.png" id="atk_3"]
+[ext_resource type="Texture2D" path="res://assets/characters/hinata/ataque/golpe/golpe giratorio_0.png" id="spin_0"]
+[ext_resource type="Texture2D" path="res://assets/characters/hinata/ataque/golpe/golpe giratorio_1.png" id="spin_1"]
+[ext_resource type="Texture2D" path="res://assets/characters/hinata/ataque/golpe/golpe giratorio_2.png" id="spin_2"]
+[ext_resource type="Texture2D" path="res://assets/characters/hinata/ataque/golpe/golpe giratorio_3.png" id="spin_3"]
+[ext_resource type="Texture2D" path="res://assets/characters/hinata/ataque/golpe/golpe giratorio_4.png" id="spin_4"]
+[ext_resource type="Texture2D" path="res://assets/characters/hinata/ataque/golpe/golpe giratorio_5.png" id="spin_5"]
+[ext_resource type="Texture2D" path="res://assets/characters/hinata/ataque/Circulo de golpe/Circulo de Golpe_0.png" id="circ_0"]
+[ext_resource type="Texture2D" path="res://assets/characters/hinata/ataque/Circulo de golpe/Esfera de energia_0.png" id="esf_0"]
+[ext_resource type="Texture2D" path="res://assets/characters/hinata/ataque/Circulo de golpe/Esfera de energia_1.png" id="esf_1"]
+[ext_resource type="Texture2D" path="res://assets/characters/hinata/ataque/Circulo de golpe/Esfera de energia_2.png" id="esf_2"]
+[ext_resource type="Texture2D" path="res://assets/characters/hinata/ataque/Circulo de golpe/Esfera de energia_3.png" id="esf_3"]
+[ext_resource type="Texture2D" uid="uid://ct4ups4x53i6d" path="res://assets/effects/jutsus/substituicao/substitution_jutsu_sheet.png" id="99_sub_sheet"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_13hvk"]
+atlas = ExtResource("99_sub_sheet")
+region = Rect2(0, 0, 64, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p4o5u"]
+atlas = ExtResource("99_sub_sheet")
+region = Rect2(0, 96, 64, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fyun2"]
+atlas = ExtResource("99_sub_sheet")
+region = Rect2(0, 192, 64, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pf2dp"]
+atlas = ExtResource("99_sub_sheet")
+region = Rect2(0, 288, 64, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f2smm"]
+atlas = ExtResource("99_sub_sheet")
+region = Rect2(0, 384, 64, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xgykd"]
+atlas = ExtResource("99_sub_sheet")
+region = Rect2(0, 480, 64, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fe3dk"]
+atlas = ExtResource("99_sub_sheet")
+region = Rect2(0, 576, 64, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1n356"]
+atlas = ExtResource("99_sub_sheet")
+region = Rect2(0, 672, 64, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gomcq"]
+atlas = ExtResource("99_sub_sheet")
+region = Rect2(0, 768, 64, 96)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("idle_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("idle_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("idle_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("idle_3")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("run_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("run_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("run_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("run_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("run_5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("run_6")
+}],
+"loop": 1,
+"name": &"run",
+"speed": 11.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("atk_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("atk_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("atk_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("atk_3")
+}],
+"loop": 0,
+"name": &"attack",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("atk_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("atk_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("atk_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("atk_3")
+}],
+"loop": 0,
+"name": &"gentle_fist",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("spin_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("spin_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("spin_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("spin_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("spin_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("spin_5")
+}],
+"loop": 0,
+"name": &"golpe_giratorio",
+"speed": 11.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("spin_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("spin_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("spin_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("spin_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("spin_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("spin_5")
+}],
+"loop": 0,
+"name": &"eight_trigrams",
+"speed": 11.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("spin_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("spin_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("spin_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("spin_3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("spin_4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("spin_5")
+}],
+"loop": 0,
+"name": &"esfera_energia",
+"speed": 11.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("esf_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("esf_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("esf_2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("esf_3")
+}],
+"loop": 1,
+"name": &"vfx_esfera_energia",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("circ_0")
+}],
+"loop": 0,
+"name": &"vfx_circulo_golpe",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("grd_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("grd_1")
+}],
+"loop": 0,
+"name": &"guard",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("grd_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("grd_1")
+}],
+"loop": 0,
+"name": &"defense",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("grd_0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("grd_1")
+}],
+"loop": 0,
+"name": &"kunai_defense",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("grd_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("grd_0")
+}],
+"loop": 0,
+"name": &"damage",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_13hvk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p4o5u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fyun2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pf2dp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f2smm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xgykd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fe3dk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1n356")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gomcq")
+}],
+"loop": 0,
+"name": &"kawarimi",
+"speed": 10.0
+}]

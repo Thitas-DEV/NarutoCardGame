@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="AbilityData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://src/core/ability_data.gd" id="1_abdt"]
+[ext_resource type="Texture2D" path="res://assets/characters/orochimaru/Sword/Sword_2.png" id="2_sw_icon"]
+
+[resource]
+script = ExtResource("1_abdt")
+id = "orochimaru_kusanagi"
+name = "Espada Kusanagi: Lâmina da Serpente"
+description = "Estende a lendária espada Kusanagi em um golpe perfurante de longo alcance."
+icon = ExtResource("2_sw_icon")
+required_element = 0
+element_cost = 0
+vigor_cost = 14
+is_exhaust = false
+ability_type = 0
+target_type = 0
+scripts = Array[Dictionary]([{"trigger": "on_play", "effect": "damage", "value": 15, "combo": 1, "hits": 1}])
+animation_key = "attack"
+delivery_type = 0
+screen_shake_intensity = 5.0
+qte_difficulty = 0
+support_name = ""
+allowed_character_ids = Array[String](["orochimaru"])
+allowed_tags = Array[String]([])

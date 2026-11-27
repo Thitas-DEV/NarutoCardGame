@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="AbilityData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://src/core/ability_data.gd" id="1_abdt"]
+[ext_resource type="Texture2D" path="res://assets/characters/hinata/ataque/ataque/ataque_2.png" id="2_icon"]
+
+[resource]
+script = ExtResource("1_abdt")
+id = "hinata_gentle_fist"
+name = "Punho Gentil (Jūken)"
+description = "Golpe preciso com a palma aberta guiado pelo Byakugan que atinge os pontos de chakra do oponente."
+icon = ExtResource("2_icon")
+vigor_cost = 12
+ability_type = 0
+target_type = 0
+delivery_type = 0
+screen_shake_intensity = 4.0
+scripts = Array[Dictionary]([{
+"combo": 1,
+"effect": "damage",
+"hits": 2,
+"trigger": "on_play",
+"value": 10
+}])
+animation_key = "gentle_fist"
+allowed_character_ids = Array[String](["hinata"])

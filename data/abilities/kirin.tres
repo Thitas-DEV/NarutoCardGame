@@ -2,11 +2,14 @@
 
 [ext_resource type="Script" uid="uid://dgwjinbc51f85" path="res://src/core/ability_data.gd" id="1_abdt"]
 
+[ext_resource type="Texture2D" path="res://assets/cards/kirin.png" id="2_card_icon"]
+
 [resource]
 script = ExtResource("1_abdt")
 id = "kirin"
 name = "Kirin: Descarga Celestial"
 description = "Invocação de raio dos céus com poder destrutivo imenso."
+icon = ExtResource("2_card_icon")
 required_element = 5
 element_cost = 3
 ability_type = 5

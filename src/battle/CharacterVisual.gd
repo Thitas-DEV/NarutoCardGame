@@ -235,6 +235,8 @@ func play_custom_animation(anim_name: String) -> void:
 		return
 		
 	print("[DEBUG] CharacterVisual tentou tocar: ", anim_name)
+	if anim_name in ["golpe_giratorio", "eight_trigrams", "esfera_energia"]:
+		_spawn_trigram_circle(anim_name == "esfera_energia")
 		
 	if animated_sprite.sprite_frames.has_animation(anim_name) and animated_sprite.sprite_frames.get_frame_count(anim_name) > 0:
 		animated_sprite.play(anim_name)
@@ -261,6 +263,55 @@ func play_custom_animation(anim_name: String) -> void:
 	if anim_name != "damage" and anim_name != "idle" and animated_sprite.sprite_frames.has_animation("attack") and animated_sprite.sprite_frames.get_frame_count("attack") > 0:
 		animated_sprite.play("attack")
 		return
+
+func _spawn_trigram_circle(with_sphere: bool = false) -> void:
+	var v_root: Node = $VisualRoot if has_node("VisualRoot") else self
+	var old_circle = v_root.get_node_or_null("TrigramCircle")
+	if old_circle:
+		old_circle.queue_free()
+	var old_sphere = v_root.get_node_or_null("TrigramEnergySphere")
+	if old_sphere:
+		old_sphere.queue_free()
+	var tex_path = "res://assets/characters/hinata/ataque/Circulo de golpe/Circulo de Golpe_0.png"
+	if ResourceLoader.exists(tex_path):
+		var circle = Sprite2D.new()
+		circle.name = "TrigramCircle"
+		circle.texture = load(tex_path)
+		circle.position = Vector2(0, 12)
+		circle.scale = Vector2(0.42, 0.42)
+		circle.z_index = -1
+		circle.modulate = Color(1.0, 1.0, 1.0, 0.0)
+		v_root.add_child(circle)
+		var tw = create_tween()
+		tw.tween_property(circle, "modulate:a", 0.95, 0.12)
+		tw.parallel().tween_property(circle, "scale", Vector2(0.58, 0.58), 0.25).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
+		tw.tween_interval(0.55 if with_sphere else 0.45)
+		tw.tween_property(circle, "modulate:a", 0.0, 0.2)
+		tw.tween_callback(func():
+			if is_instance_valid(circle):
+				circle.queue_free()
+		)
+	if with_sphere and ResourceLoader.exists("res://data/vfx/hinata_esfera_energia_frames.tres"):
+		var sphere = AnimatedSprite2D.new()
+		sphere.name = "TrigramEnergySphere"
+		sphere.sprite_frames = load("res://data/vfx/hinata_esfera_energia_frames.tres")
+		sphere.animation = "default"
+		sphere.position = Vector2(0, -28)
+		sphere.scale = Vector2(0.25, 0.25)
+		sphere.z_index = 3
+		sphere.modulate = Color(1.0, 1.0, 1.0, 0.0)
+		v_root.add_child(sphere)
+		sphere.play("default")
+		var tw_s = create_tween()
+		tw_s.tween_property(sphere, "modulate:a", 0.85, 0.14)
+		tw_s.parallel().tween_property(sphere, "scale", Vector2(0.48, 0.48), 0.28).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
+		tw_s.tween_interval(0.48)
+		tw_s.tween_property(sphere, "scale", Vector2(0.62, 0.62), 0.18)
+		tw_s.parallel().tween_property(sphere, "modulate:a", 0.0, 0.18)
+		tw_s.tween_callback(func():
+			if is_instance_valid(sphere):
+				sphere.queue_free()
+		)
 
 func play_celebration(on_finished: Callable = Callable()) -> void:
 	SoundManager.play_sfx("hit")
@@ -546,7 +597,14 @@ func _execute_melee_dash(ability: AbilityData, target_character: Node2D, on_hit:
 				_trigger_screen_shake(ability.screen_shake_intensity if ability.screen_shake_intensity > 0 else 3.0)
 			)
 			# 3. Intervalo de impacto do golpe (dá tempo para a animação tocar antes de voltar pro idle)
-			tw.tween_interval(0.65)
+			var strike_duration = 0.65
+			var s_key = ability.animation_key if ability.animation_key != "" else "attack"
+			if animated_sprite and animated_sprite.sprite_frames and animated_sprite.sprite_frames.has_animation(s_key):
+				var fc = animated_sprite.sprite_frames.get_frame_count(s_key)
+				var spd = animated_sprite.sprite_frames.get_animation_speed(s_key)
+				if fc > 0 and spd > 0.0:
+					strike_duration = clampf(float(fc) / spd, 0.65, 1.45)
+			tw.tween_interval(strike_duration)
 			# 4. Retorna para a posição base
 			tw.tween_property(self, "global_position", base_pos, 0.2).set_trans(Tween.TRANS_QUAD)
 			# 5. Volta à animação "idle" e finaliza estado de animação

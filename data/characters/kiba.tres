@@ -1,17 +1,20 @@
-[gd_resource type="Resource" script_class="CharacterData" load_steps=6 format=3]
+[gd_resource type="Resource" script_class="CharacterData" load_steps=9 format=3]
 
 [ext_resource type="Script" path="res://src/core/character_data.gd" id="1_chdt"]
-[ext_resource type="Resource" path="res://data/abilities/rock_lee_kick.tres" id="2_rock_lee_kick"]
-[ext_resource type="Resource" path="res://data/abilities/naruto_punch.tres" id="3_naruto_punch"]
-[ext_resource type="Resource" path="res://data/abilities/dynamic_entry.tres" id="4_dynamic_entry"]
+[ext_resource type="Resource" path="res://data/abilities/kiba_claw_slash.tres" id="2_kiba_claw"]
+[ext_resource type="Resource" path="res://data/abilities/kiba_gatsuga.tres" id="3_kiba_gatsuga"]
+[ext_resource type="Resource" path="res://data/abilities/kiba_akamaru_rush.tres" id="4_kiba_akamaru"]
 [ext_resource type="Resource" path="res://data/abilities/kawarimi_trap.tres" id="5_kawarimi_trap"]
 [ext_resource type="Resource" path="res://data/abilities/iron_guard.tres" id="6_iron_guard"]
+[ext_resource type="SpriteFrames" path="res://data/characters/kiba_frames.tres" id="7_kiba_frames"]
+[ext_resource type="Texture2D" path="res://assets/characters/kiba/idle/idle_0.png" id="8_kiba_portrait"]
 
 [resource]
 script = ExtResource("1_chdt")
 id = "kiba"
 name = "Kiba Inuzuka"
 title = "Presa Sobre Presa (Gatsuga)"
+portrait = ExtResource("8_kiba_portrait")
 tags = Array[String]([])
 max_hp = 85
 current_hp = 85
@@ -21,4 +24,5 @@ attack_modifier = 1.0
 avatar_color = Color(0.55, 0.35, 0.25, 1)
 secondary_color = Color(0.3, 0.15, 0.1, 1)
 chakra_affinities = Array[int]([4])
-starting_deck = Array[Resource("res://src/core/ability_data.gd")]([ExtResource("2_rock_lee_kick"), ExtResource("2_rock_lee_kick"), ExtResource("3_naruto_punch"), ExtResource("4_dynamic_entry"), ExtResource("5_kawarimi_trap"), ExtResource("6_iron_guard")])
+sprite_frames = ExtResource("7_kiba_frames")
+starting_deck = Array[Resource("res://src/core/ability_data.gd")]([ExtResource("2_kiba_claw"), ExtResource("2_kiba_claw"), ExtResource("3_kiba_gatsuga"), ExtResource("3_kiba_gatsuga"), ExtResource("4_kiba_akamaru"), ExtResource("5_kawarimi_trap"), ExtResource("6_iron_guard")])

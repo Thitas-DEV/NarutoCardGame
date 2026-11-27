@@ -106,8 +106,9 @@ func _render_world_tabs() -> void:
 		var is_unlocked = StoryCampaignData.is_world_unlocked(w_id, GameManager.completed_stages)
 		
 		var tab_btn = Button.new()
-		tab_btn.custom_minimum_size = Vector2(250, 42)
+		tab_btn.custom_minimum_size = Vector2(180, 40)
 		tab_btn.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		tab_btn.add_theme_font_size_override("font_size", 13)
 		
 		var prefix = ""
 		if not is_unlocked:
@@ -169,16 +170,16 @@ func _create_stage_card(stage: Dictionary) -> PanelContainer:
 	var is_completed = GameManager.completed_stages.has(stage_id)
 	
 	var container = PanelContainer.new()
-	container.custom_minimum_size = Vector2(560, 100)
+	container.custom_minimum_size = Vector2(0, 96)
 	container.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	
 	var style = StyleBoxFlat.new()
 	style.set_corner_radius_all(8)
 	style.set_border_width_all(2)
-	style.content_margin_left = 16
-	style.content_margin_right = 16
-	style.content_margin_top = 10
-	style.content_margin_bottom = 10
+	style.content_margin_left = 14
+	style.content_margin_right = 14
+	style.content_margin_top = 8
+	style.content_margin_bottom = 8
 	
 	if is_completed:
 		style.bg_color = Color(0.08, 0.18, 0.12, 0.95)
@@ -194,15 +195,15 @@ func _create_stage_card(stage: Dictionary) -> PanelContainer:
 	
 	var hbox = HBoxContainer.new()
 	hbox.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	hbox.add_theme_constant_override("separation", 16)
+	hbox.add_theme_constant_override("separation", 12)
 	container.add_child(hbox)
 	
 	# Left: Stage Number Badge
 	var badge = Panel.new()
-	badge.custom_minimum_size = Vector2(64, 64)
+	badge.custom_minimum_size = Vector2(56, 56)
 	badge.size_flags_vertical = Control.SIZE_SHRINK_CENTER
 	var b_style = StyleBoxFlat.new()
-	b_style.set_corner_radius_all(32)
+	b_style.set_corner_radius_all(28)
 	if is_completed:
 		b_style.bg_color = Color(0.15, 0.4, 0.22)
 		b_style.border_color = Color(0.3, 0.9, 0.45)
@@ -220,7 +221,7 @@ func _create_stage_card(stage: Dictionary) -> PanelContainer:
 	num_lbl.set_anchors_preset(Control.PRESET_FULL_RECT)
 	num_lbl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	num_lbl.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
-	num_lbl.add_theme_font_size_override("font_size", 16)
+	num_lbl.add_theme_font_size_override("font_size", 15)
 	num_lbl.add_theme_color_override("font_color", Color.WHITE)
 	badge.add_child(num_lbl)
 	hbox.add_child(badge)
@@ -229,9 +230,11 @@ func _create_stage_card(stage: Dictionary) -> PanelContainer:
 	var vbox = VBoxContainer.new()
 	vbox.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	vbox.alignment = BoxContainer.ALIGNMENT_CENTER
+	vbox.add_theme_constant_override("separation", 2)
 	
 	var title_lbl = Label.new()
 	title_lbl.text = stage.get("title", "")
+	title_lbl.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	title_lbl.add_theme_font_size_override("font_size", 15)
 	if is_completed:
 		title_lbl.add_theme_color_override("font_color", Color(0.5, 1.0, 0.6))
@@ -243,6 +246,7 @@ func _create_stage_card(stage: Dictionary) -> PanelContainer:
 	
 	var sub_lbl = Label.new()
 	sub_lbl.text = stage.get("subtitle", "")
+	sub_lbl.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	sub_lbl.add_theme_font_size_override("font_size", 12)
 	sub_lbl.add_theme_color_override("font_color", Color(0.75, 0.75, 0.8) if is_unlocked else Color(0.4, 0.4, 0.45))
 	vbox.add_child(sub_lbl)
@@ -261,6 +265,7 @@ func _create_stage_card(stage: Dictionary) -> PanelContainer:
 	
 	var match_info = Label.new()
 	match_info.text = "Heróis: %s  |  Oponente: %s" % [heroes_str, enemy_str]
+	match_info.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	match_info.add_theme_font_size_override("font_size", 11)
 	match_info.add_theme_color_override("font_color", Color(0.6, 0.7, 0.8) if is_unlocked else Color(0.35, 0.35, 0.4))
 	vbox.add_child(match_info)
@@ -268,7 +273,7 @@ func _create_stage_card(stage: Dictionary) -> PanelContainer:
 	
 	# Right: Action / Status Button
 	var action_btn = Button.new()
-	action_btn.custom_minimum_size = Vector2(130, 42)
+	action_btn.custom_minimum_size = Vector2(124, 40)
 	action_btn.size_flags_vertical = Control.SIZE_SHRINK_CENTER
 	var btn_style = StyleBoxFlat.new()
 	btn_style.set_corner_radius_all(6)

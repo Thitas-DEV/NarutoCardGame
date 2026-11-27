@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="AbilityData" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://src/core/ability_data.gd" id="1_abdt"]
+[ext_resource type="SpriteFrames" path="res://data/vfx/akamaru_summon_frames.tres" id="2_ak_vfx"]
+[ext_resource type="Texture2D" path="res://assets/characters/kiba/Golpe/Akamaru/Invocação/invocação_8.png" id="3_ak_icon"]
+
+[resource]
+script = ExtResource("1_abdt")
+id = "kiba_akamaru_rush"
+name = "Investida Bestial: Akamaru"
+description = "Akamaru surge da fumaça e ataca o inimigo em sincronia com Kiba."
+icon = ExtResource("3_ak_icon")
+required_element = 4
+element_cost = 1
+is_exhaust = false
+ability_type = 1
+target_type = 0
+scripts = Array[Dictionary]([{"trigger": "on_play", "effect": "damage", "value": 16, "combo": 1, "hits": 1}])
+animation_key = "claw_attack"
+vfx_sprite_frames = ExtResource("2_ak_vfx")
+delivery_type = 1
+projectile_color = Color(0.85, 0.85, 0.9, 1)
+projectile_speed = 950.0
+screen_shake_intensity = 5.0
+qte_difficulty = 0
+support_name = ""
+allowed_character_ids = Array[String](["kiba"])
+allowed_tags = Array[String]([])

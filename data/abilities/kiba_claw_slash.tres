@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="AbilityData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://src/core/ability_data.gd" id="1_abdt"]
+[ext_resource type="Texture2D" path="res://assets/characters/kiba/Golpe/Ataque com garras/garras_41.png" id="2_icon"]
+
+[resource]
+script = ExtResource("1_abdt")
+id = "kiba_claw_slash"
+name = "Garras da Besta"
+description = "Concentra chakra nas garras e avança em velocidade animal para dilacerar o oponente."
+icon = ExtResource("2_icon")
+required_element = 0
+element_cost = 0
+vigor_cost = 12
+is_exhaust = false
+ability_type = 0
+target_type = 0
+scripts = Array[Dictionary]([{"trigger": "on_play", "effect": "damage", "value": 13, "combo": 1, "hits": 1}])
+animation_key = "claw_attack"
+delivery_type = 0
+screen_shake_intensity = 4.0
+qte_difficulty = 0
+support_name = ""
+allowed_character_ids = Array[String](["kiba"])
+allowed_tags = Array[String]([])

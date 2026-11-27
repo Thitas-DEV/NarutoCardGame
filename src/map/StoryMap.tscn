@@ -172,16 +172,16 @@ anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 offset_left = 25.0
-offset_top = 175.0
+offset_top = 172.0
 offset_right = -25.0
 offset_bottom = -15.0
 grow_horizontal = 2
 grow_vertical = 2
+horizontal_scroll_mode = 0
 
 [node name="StagesGrid" type="GridContainer" parent="StageScroll" unique_id=1083378029]
 layout_mode = 2
 size_flags_horizontal = 3
-size_flags_vertical = 3
 theme_override_constants/h_separation = 16
 theme_override_constants/v_separation = 12
 columns = 2

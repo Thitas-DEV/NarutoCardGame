@@ -2,11 +2,14 @@
 
 [ext_resource type="Script" uid="uid://dgwjinbc51f85" path="res://src/core/ability_data.gd" id="1_abdt"]
 
+[ext_resource type="Texture2D" path="res://assets/characters/naruto/naruto/puch/fast pùch/dojvngo3.png" id="2_card_icon"]
+
 [resource]
 script = ExtResource("1_abdt")
 id = "naruto_punch"
 name = "Soco Ninja"
 description = "Desfere um golpe frontal rápido e acumula combo."
+icon = ExtResource("2_card_icon")
 vigor_cost = 12
 screen_shake_intensity = 3.0
 scripts = Array[Dictionary]([{

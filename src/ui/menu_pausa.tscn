@@ -1,51 +1,217 @@
 [gd_scene format=3 uid="uid://bhm2aux443fj6"]
 
 [ext_resource type="Script" uid="uid://da34nwv0x4agt" path="res://src/ui/menu_pausa.gd" id="1_8d3ek"]
+[ext_resource type="Texture2D" path="res://assets/UI/ninja_scroll_storm.png" id="2_scroll"]
+[ext_resource type="FontFile" path="res://assets/fonts/Oswald/static/Oswald-Bold.ttf" id="3_font"]
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_g4v7s"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_left_roller"]
+atlas = ExtResource("2_scroll")
+region = Rect2(40, 32, 63, 314)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_scroll_paper"]
+atlas = ExtResource("2_scroll")
+region = Rect2(103, 32, 480, 314)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_right_roller"]
+atlas = ExtResource("2_scroll")
+region = Rect2(583, 32, 54, 314)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_divider"]
+bg_color = Color(0.45, 0.22, 0.1, 0.65)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_btn_normal"]
+bg_color = Color(0.22, 0.13, 0.08, 0.92)
+border_width_left = 3
+border_width_top = 1
+border_width_right = 3
+border_width_bottom = 2
+border_color = Color(0.72, 0.48, 0.16, 0.95)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+content_margin_left = 18.0
+content_margin_top = 4.0
+content_margin_right = 18.0
+content_margin_bottom = 4.0
+shadow_color = Color(0, 0, 0, 0.25)
+shadow_size = 4
+shadow_offset = Vector2(0, 2)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_btn_hover"]
+bg_color = Color(0.55, 0.18, 0.08, 0.96)
+border_width_left = 4
+border_width_top = 2
+border_width_right = 4
+border_width_bottom = 2
+border_color = Color(0.96, 0.76, 0.24, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+content_margin_left = 18.0
+content_margin_top = 4.0
+content_margin_right = 18.0
+content_margin_bottom = 4.0
+shadow_color = Color(0.9, 0.5, 0.1, 0.35)
+shadow_size = 6
+shadow_offset = Vector2(0, 2)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_btn_pressed"]
+bg_color = Color(0.38, 0.12, 0.05, 1)
+border_width_left = 3
+border_width_top = 2
+border_width_right = 3
+border_width_bottom = 1
+border_color = Color(1, 0.82, 0.3, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+content_margin_left = 18.0
+content_margin_top = 5.0
+content_margin_right = 18.0
+content_margin_bottom = 3.0
 
 [node name="Menu_pausa" type="CanvasLayer" unique_id=1831560146]
+layer = 50
 process_mode = 3
 script = ExtResource("1_8d3ek")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=920181138]
-offset_right = 1282.0
-offset_bottom = 722.0
-color = Color(0, 0, 0, 0.4862745)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.02, 0.03, 0.05, 0.72)
 
-[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1750603370]
+[node name="CenterAnchor" type="Control" parent="." unique_id=1440291821]
+layout_mode = 3
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -20.0
-offset_top = -29.5
-offset_right = 20.0
-offset_bottom = 29.5
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Tittle" type="Label" parent="VBoxContainer" unique_id=1609080238]
+[node name="ScrollRoot" type="Control" parent="CenterAnchor" unique_id=1440291822]
+anchors_preset = 0
+scale = Vector2(1.18, 1.18)
+
+[node name="ScrollBodyClip" type="Control" parent="CenterAnchor/ScrollRoot" unique_id=1440291823]
+clip_contents = true
+anchors_preset = 0
+offset_left = -240.0
+offset_top = -157.0
+offset_right = 240.0
+offset_bottom = 157.0
+
+[node name="ScrollPaper" type="TextureRect" parent="CenterAnchor/ScrollRoot/ScrollBodyClip" unique_id=1440291824]
+layout_mode = 0
+offset_right = 480.0
+offset_bottom = 314.0
+texture = SubResource("AtlasTexture_scroll_paper")
+expand_mode = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterAnchor/ScrollRoot/ScrollBodyClip/ScrollPaper" unique_id=1750603370]
+layout_mode = 0
+offset_left = 85.0
+offset_top = 52.0
+offset_right = 395.0
+offset_bottom = 264.0
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="Tittle" type="Label" parent="CenterAnchor/ScrollRoot/ScrollBodyClip/ScrollPaper/VBoxContainer" unique_id=1609080238]
 layout_mode = 2
-size_flags_vertical = 0
+theme_override_colors/font_color = Color(0.32, 0.14, 0.06, 1)
+theme_override_colors/font_outline_color = Color(0.95, 0.85, 0.65, 0.7)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 24
 text = "JOGO PAUSADO"
+horizontal_alignment = 1
 
-[node name="Resume" type="Button" parent="VBoxContainer" unique_id=1956643433]
+[node name="Divider" type="Panel" parent="CenterAnchor/ScrollRoot/ScrollBodyClip/ScrollPaper/VBoxContainer" unique_id=1440291825]
+custom_minimum_size = Vector2(220, 2)
 layout_mode = 2
-text = "Resume"
+size_flags_horizontal = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_divider")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="VBoxContainer/Resume" unique_id=76409839]
-sprite_frames = SubResource("SpriteFrames_g4v7s")
-
-[node name="Menu_Principal" type="Button" parent="VBoxContainer" unique_id=1193632743]
+[node name="Resume" type="Button" parent="CenterAnchor/ScrollRoot/ScrollBodyClip/ScrollPaper/VBoxContainer" unique_id=1956643433]
+custom_minimum_size = Vector2(240, 38)
 layout_mode = 2
-text = "Main Menu"
+size_flags_horizontal = 4
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0.98, 0.93, 0.8, 1)
+theme_override_colors/font_hover_color = Color(1, 0.96, 0.85, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.85, 0.4, 1)
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_btn_normal")
+theme_override_styles/hover = SubResource("StyleBoxFlat_btn_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_btn_pressed")
+theme_override_styles/focus = SubResource("StyleBoxFlat_btn_hover")
+text = "CONTINUAR"
 
-[node name="Sair" type="Button" parent="VBoxContainer" unique_id=516478967]
+[node name="Menu_Principal" type="Button" parent="CenterAnchor/ScrollRoot/ScrollBodyClip/ScrollPaper/VBoxContainer" unique_id=1193632743]
+custom_minimum_size = Vector2(240, 38)
 layout_mode = 2
-text = "EXIT"
+size_flags_horizontal = 4
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0.98, 0.93, 0.8, 1)
+theme_override_colors/font_hover_color = Color(1, 0.96, 0.85, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.85, 0.4, 1)
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_btn_normal")
+theme_override_styles/hover = SubResource("StyleBoxFlat_btn_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_btn_pressed")
+theme_override_styles/focus = SubResource("StyleBoxFlat_btn_hover")
+text = "MENU PRINCIPAL"
 
-[connection signal="pressed" from="VBoxContainer/Resume" to="." method="_on_resume_pressed"]
-[connection signal="pressed" from="VBoxContainer/Menu_Principal" to="." method="_on_menu_principal_pressed"]
-[connection signal="pressed" from="VBoxContainer/Sair" to="." method="_on_sair_pressed"]
+[node name="Sair" type="Button" parent="CenterAnchor/ScrollRoot/ScrollBodyClip/ScrollPaper/VBoxContainer" unique_id=516478967]
+custom_minimum_size = Vector2(240, 38)
+layout_mode = 2
+size_flags_horizontal = 4
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(1, 0.78, 0.72, 1)
+theme_override_colors/font_hover_color = Color(1, 0.92, 0.88, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.65, 0.55, 1)
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_btn_normal")
+theme_override_styles/hover = SubResource("StyleBoxFlat_btn_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_btn_pressed")
+theme_override_styles/focus = SubResource("StyleBoxFlat_btn_hover")
+text = "SAIR DO JOGO"
+
+[node name="LeftRoller" type="TextureRect" parent="CenterAnchor/ScrollRoot" unique_id=1440291826]
+layout_mode = 0
+offset_left = -301.0
+offset_top = -157.0
+offset_right = -238.0
+offset_bottom = 157.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_left_roller")
+expand_mode = 1
+
+[node name="RightRoller" type="TextureRect" parent="CenterAnchor/ScrollRoot" unique_id=1440291827]
+layout_mode = 0
+offset_left = 238.0
+offset_top = -157.0
+offset_right = 292.0
+offset_bottom = 157.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_right_roller")
+expand_mode = 1
+
+[connection signal="pressed" from="CenterAnchor/ScrollRoot/ScrollBodyClip/ScrollPaper/VBoxContainer/Resume" to="." method="_on_resume_pressed"]
+[connection signal="pressed" from="CenterAnchor/ScrollRoot/ScrollBodyClip/ScrollPaper/VBoxContainer/Menu_Principal" to="." method="_on_menu_principal_pressed"]
+[connection signal="pressed" from="CenterAnchor/ScrollRoot/ScrollBodyClip/ScrollPaper/VBoxContainer/Sair" to="." method="_on_sair_pressed"]

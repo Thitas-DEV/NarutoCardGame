@@ -1,0 +1,361 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" uid="uid://bbw7mgy4pif14" path="res://assets/characters/orochimaru/idle/idle_2.png" id="1_idle2"]
+[ext_resource type="Texture2D" uid="uid://b5xcm8fmkybk6" path="res://assets/characters/orochimaru/idle/idle_3.png" id="2_idle3"]
+[ext_resource type="Texture2D" uid="uid://dbf108lfdyccr" path="res://assets/characters/orochimaru/idle/idle_4.png" id="3_idle4"]
+[ext_resource type="Texture2D" uid="uid://cohslvplqaf6j" path="res://assets/characters/orochimaru/idle/idle_5.png" id="4_idle5"]
+[ext_resource type="Texture2D" uid="uid://c6mwiplcv7te6" path="res://assets/characters/orochimaru/Run/run_0.png" id="5_run0"]
+[ext_resource type="Texture2D" uid="uid://dpg3qsl0etwhk" path="res://assets/characters/orochimaru/Run/run_1.png" id="6_run1"]
+[ext_resource type="Texture2D" uid="uid://b12qc2jld3r6p" path="res://assets/characters/orochimaru/Run/run_2.png" id="7_run2"]
+[ext_resource type="Texture2D" uid="uid://cpf2jolqyjhrg" path="res://assets/characters/orochimaru/Run/run_3.png" id="8_run3"]
+[ext_resource type="Texture2D" uid="uid://dkwfvcj82kaj7" path="res://assets/characters/orochimaru/Run/run_4.png" id="9_run4"]
+[ext_resource type="Texture2D" uid="uid://dylu58agaxcon" path="res://assets/characters/orochimaru/Run/run_5.png" id="10_run5"]
+[ext_resource type="Texture2D" uid="uid://cx4yskiehf0ld" path="res://assets/characters/orochimaru/Sword/Sword_0.png" id="11_sw0"]
+[ext_resource type="Texture2D" uid="uid://cclrmk7eugrn" path="res://assets/characters/orochimaru/Sword/Sword_1.png" id="12_sw1"]
+[ext_resource type="Texture2D" uid="uid://ejcqp1cavugq" path="res://assets/characters/orochimaru/Sword/Sword_2.png" id="13_sw2"]
+[ext_resource type="Texture2D" uid="uid://dewi1p8wxc0hd" path="res://assets/characters/orochimaru/Sword/Sword_3.png" id="14_sw3"]
+[ext_resource type="Texture2D" uid="uid://bea5ml8x88q06" path="res://assets/characters/orochimaru/Sword/Sword_4.png" id="15_sw4"]
+[ext_resource type="Texture2D" uid="uid://hk03ralkbbbv" path="res://assets/characters/orochimaru/Sword/Sword_5.png" id="16_sw5"]
+[ext_resource type="Texture2D" uid="uid://cvtirc4v3bcmm" path="res://assets/characters/orochimaru/Guard/defesa_0.png" id="17_grd0"]
+[ext_resource type="Texture2D" uid="uid://4i20aakxomvx" path="res://assets/characters/orochimaru/Guard/defesa_1.png" id="18_grd1"]
+[ext_resource type="Texture2D" uid="uid://c4rdlfj1d75ne" path="res://assets/characters/orochimaru/Guard/defesa_2.png" id="19_grd2"]
+[ext_resource type="Texture2D" uid="uid://ol36n02gkyuu" path="res://assets/characters/orochimaru/damage/damage_0.png" id="20_dmg0"]
+[ext_resource type="Texture2D" uid="uid://b72bdv447oxo7" path="res://assets/characters/orochimaru/damage/damage_10.png" id="21_dmg10"]
+[ext_resource type="Texture2D" uid="uid://easida5flaqq" path="res://assets/characters/orochimaru/damage/damage_20.png" id="22_dmg20"]
+[ext_resource type="Texture2D" uid="uid://hxl3pq8y00xg" path="res://assets/characters/orochimaru/Animação Golpe/Invocação Cobra/Invocação Cobra_0.png" id="23_sum0"]
+[ext_resource type="Texture2D" uid="uid://bi4qhiffhxfef" path="res://assets/characters/orochimaru/Animação Golpe/Invocação Cobra/Invocação Cobra_1.png" id="24_sum1"]
+[ext_resource type="Texture2D" uid="uid://bupg4p3d7dvcj" path="res://assets/characters/orochimaru/Animação Golpe/Invocação Cobra/Invocação Cobra_2.png" id="25_sum2"]
+[ext_resource type="Texture2D" uid="uid://bstoeomaemg3g" path="res://assets/characters/orochimaru/Selo de mão/Selo de mão_0.png" id="27_selo0"]
+[ext_resource type="Texture2D" uid="uid://c2qhnjxwdrh6h" path="res://assets/characters/orochimaru/Selo de mão/Selo de mão_1.png" id="28_selo1"]
+[ext_resource type="Texture2D" uid="uid://ct4ups4x53i6d" path="res://assets/effects/jutsus/substituicao/substitution_jutsu_sheet.png" id="26_sub_sheet"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_13hvk"]
+atlas = ExtResource("26_sub_sheet")
+region = Rect2(0, 0, 64, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p4o5u"]
+atlas = ExtResource("26_sub_sheet")
+region = Rect2(0, 96, 64, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fyun2"]
+atlas = ExtResource("26_sub_sheet")
+region = Rect2(0, 192, 64, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pf2dp"]
+atlas = ExtResource("26_sub_sheet")
+region = Rect2(0, 288, 64, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f2smm"]
+atlas = ExtResource("26_sub_sheet")
+region = Rect2(0, 384, 64, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xgykd"]
+atlas = ExtResource("26_sub_sheet")
+region = Rect2(0, 480, 64, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fe3dk"]
+atlas = ExtResource("26_sub_sheet")
+region = Rect2(0, 576, 64, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1n356"]
+atlas = ExtResource("26_sub_sheet")
+region = Rect2(0, 672, 64, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gomcq"]
+atlas = ExtResource("26_sub_sheet")
+region = Rect2(0, 768, 64, 96)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_idle2")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("2_idle3")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("3_idle4")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("4_idle5")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 6.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_sw0")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("12_sw1")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("13_sw2")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("14_sw3")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("15_sw4")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("16_sw5")
+}],
+"loop": 0,
+"name": &"attack",
+"speed": 10.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_sw0")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("12_sw1")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("13_sw2")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("14_sw3")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("15_sw4")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("16_sw5")
+}],
+"loop": 0,
+"name": &"kusanagi_slash",
+"speed": 10.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("27_selo0")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("28_selo1")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("23_sum0")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("24_sum1")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("25_sum2")
+}],
+"loop": 0,
+"name": &"snake_summon",
+"speed": 8.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("27_selo0")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("28_selo1")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("23_sum0")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("24_sum1")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("25_sum2")
+}],
+"loop": 0,
+"name": &"invocacao_cobra",
+"speed": 8.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("27_selo0")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("28_selo1")
+}],
+"loop": 0,
+"name": &"selo_de_mao",
+"speed": 6.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("27_selo0")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("28_selo1")
+}],
+"loop": 0,
+"name": &"sinal_de_mao",
+"speed": 6.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("17_grd0")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("18_grd1")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("19_grd2")
+}],
+"loop": 0,
+"name": &"guard",
+"speed": 6.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("17_grd0")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("18_grd1")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("19_grd2")
+}],
+"loop": 0,
+"name": &"defense",
+"speed": 6.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("17_grd0")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("18_grd1")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("19_grd2")
+}],
+"loop": 0,
+"name": &"kunai_defense",
+"speed": 6.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("20_dmg0")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("21_dmg10")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("22_dmg20")
+}],
+"loop": 0,
+"name": &"damage",
+"speed": 6.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_run0")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("6_run1")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("7_run2")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("8_run3")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("9_run4")
+},
+{
+"duration": 1.0,
+"texture": ExtResource("10_run5")
+}],
+"loop": 1,
+"name": &"run",
+"speed": 10.0
+},
+{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_13hvk")
+},
+{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p4o5u")
+},
+{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fyun2")
+},
+{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pf2dp")
+},
+{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f2smm")
+},
+{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xgykd")
+},
+{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fe3dk")
+},
+{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1n356")
+},
+{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gomcq")
+}],
+"loop": 0,
+"name": &"kawarimi",
+"speed": 10.0
+}]

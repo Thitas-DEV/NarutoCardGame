@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="AbilityData" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://src/core/ability_data.gd" id="1_abdt"]
+[ext_resource type="SpriteFrames" path="res://data/vfx/invocacao_cobra_frames.tres" id="2_snake_vfx"]
+[ext_resource type="Texture2D" path="res://assets/characters/orochimaru/Golpe/Invocação Cobra/invocação cobra_7.png" id="3_snake_icon"]
+
+[resource]
+script = ExtResource("1_abdt")
+id = "orochimaru_snake_summon"
+name = "Kuchiyose: Invocação da Serpente Gigante"
+description = "Invoca uma serpente colossal que emerge sob o inimigo e o esmaga com suas presas."
+icon = ExtResource("3_snake_icon")
+required_element = 4
+element_cost = 2
+is_exhaust = false
+ability_type = 1
+target_type = 0
+scripts = Array[Dictionary]([{"trigger": "on_play", "effect": "damage", "value": 26, "combo": 1, "hits": 1}, {"trigger": "on_play", "effect": "shield", "value": 8}])
+animation_key = "snake_summon"
+vfx_sprite_frames = ExtResource("2_snake_vfx")
+delivery_type = 1
+projectile_color = Color(0.5, 0.25, 0.65, 1)
+projectile_speed = 900.0
+screen_shake_intensity = 9.0
+qte_difficulty = 0
+support_name = ""
+allowed_character_ids = Array[String](["orochimaru"])
+allowed_tags = Array[String]([])
